@@ -1,0 +1,220 @@
+[
+  {
+    "id": "Ugy_fsfDv1KscWpa2iV4AaABAg",
+    "author": "@realworldaudio",
+    "text": "Links of the video to the MLTL designs shown: \nhttps://www.nbdesigns.work/shop/p/mltl-4-mass-loaded-transmission-line-speaker-build-manual\nhttps://www.nbdesigns.work/shop/p/mltl-6-mass-loaded-transmission-line-speaker-build-manual",
+    "published": "2025-03-21T01:35:15Z",
+    "replies": []
+  },
+  {
+    "id": "UgwgcZ3TADamSwfxr014AaABAg",
+    "author": "@asadabbasmirza9519",
+    "text": "Recommend the proper speaker type for 10 inch full range , voight pipe?",
+    "published": "2025-06-19T18:35:33Z",
+    "replies": []
+  },
+  {
+    "id": "UgxFmYR3GRzf3Pupnq14AaABAg",
+    "author": "@zehboss",
+    "text": "Hi I bought a new house. The theater room has two 21 foot folded Voight pipes built in to the ceiling as sub woofers.  The speaker baffle is 21\" by 21\". Internal volume  is 16.8 cubic feet. What subwoofers would you suggest for this application? Watch your videos all the time. Thanks",
+    "published": "2025-05-11T09:22:29Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Hello, that is absolutely EPIC! First, I would measure what diameter driver was in the cabinet. Is there a way to figure out what was originally used? \nIf not, I would suggest as big as possible. 15in or 18in. My suggestion would be an Altec 515, any series (515A,B,C,D,E,F,G,H... etc, whichever you can find.) Other than that, other Altec drivers, JBLs. If you cannot source those, then pick a 15in driver that is available. It will be absolutely epic!! ; ) You struck gold there.",
+        "published": "2025-05-12T21:10:42Z",
+        "parentId": "UgxFmYR3GRzf3Pupnq14AaABAg"
+      },
+      {
+        "author": "@zehboss",
+        "text": "@realworldaudio There are no drivers installed, no holes cut. The baffle is 21\" square 2\" thick ultra dense plywood. No speaker  holes cut yet.",
+        "published": "2025-05-14T10:52:16Z",
+        "parentId": "UgxFmYR3GRzf3Pupnq14AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgzjEhNlRq1zEOaftoR4AaABAg",
+    "author": "@antoniocruz5714",
+    "text": "Dear Janos: You've talked a lot about the Dynaco ST70 amplifier and, after hear your opinion about it, I have a question for you, if it will deserve your attention: how about the Dynaco Mark III? Are so kind to let us know your thoughts about these Dynaco´s monobloc? Many thanks in advance and the best for you!",
+    "published": "2025-04-14T22:16:05Z",
+    "replies": []
+  },
+  {
+    "id": "UgxEhvjC12qyCtWjuql4AaABAg",
+    "author": "@joaocasanova6372",
+    "text": "Hi, Janos. Can you explain what is the diference between the ‘damp-duct Voigt pipe’ and the ‘mass loaded voigt pipe’? Thanks in advance.",
+    "published": "2025-04-05T00:02:09Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "I think you meant dampened vs mass loaded. I made a video on that. Briefly: mass loading is with air, dampening is with a dampening material. \nMass loading is taking a pipe halfway to a bass reflex, so it's still a pipe but the energy is converted to lower frequencies. You sacrifice speed for better ability to transmit low end energy to the air. (It is not always better - is is better only in those cases where the speaker does not couple to the air.) When a pipe can couple to the room perfectly, then mass loading is a drawback. When air coupling is not good, then mass loading is a huge improvement.\nDampening: tones down the cabinet, needed when it is \"too lively\". It curbs unwanted excesses, but also leaves the sound empty and boring. Helpful tool to fix problematic speakers, but the amount to be applied needs to be carefully experimented with. On the long term, I have always found that when a cabinet needs dampening, it;s better to redesign it, as dampening takes away the \"spark of life\" from music - while you can get an audiofile speaker, it will not connect you to music as much as you want to.",
+        "published": "2025-05-12T21:17:50Z",
+        "parentId": "UgxEhvjC12qyCtWjuql4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugw4GOk0WsE1TITuhzx4AaABAg",
+    "author": "@barendbrink5103",
+    "text": "I am honored that you would take that much time to put together such a thorough and well though-out response to my question.  THANK YOU Janos.  I really appreciate the time you took and the knowledge your shared.  I intend to use your feedback in my MLTL 6 Tower build and I just added the ST70 to my project list.  🙂",
+    "published": "2025-04-01T05:56:00Z",
+    "replies": []
+  },
+  {
+    "id": "UgzD6URxn90fsDUBhjp4AaABAg",
+    "author": "@NickP333",
+    "text": "Hi Janos. As far as leaving an ST-70 stock, the 6U8 seems very similar to the original 7199 driver tubes. (Plus, I have a decent little stash of 6U8’s, my old HH Scott amp uses them) I may have a couple 7199’s somewhere, but if not, I looked at the data sheets, and the 6U8 seems to just need a couple wires moved from what it would be with the 7199. From what I’ve read, people claim that after doing this mod, the 6U8 sounds extremely similar to the 7199, if not better? \n\nDo you know if there’s any truth to this, or have any experience with the 6U8 and it’s sound signature? Thank you in advance. 🔊🥳🎶💜🐱🐱",
+    "published": "2025-03-27T10:38:01Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "I have never tried the 6U8, although I have a stash of it myself... I think I should restore a pair of st70, one with stock driver, the other the 6U8 driver, and compare directly. :) I wish I had the time!!!! :)",
+        "published": "2025-04-01T03:20:37Z",
+        "parentId": "UgzD6URxn90fsDUBhjp4AaABAg"
+      },
+      {
+        "author": "@NickP333",
+        "text": "@realworldaudio Thanks for your response to this, Janos. I’ll try and ask Frank. If anyone would know, it’d be one of you guys. Thanks again, Janos. 🐱🐱🔊💜🎶",
+        "published": "2025-04-01T09:23:33Z",
+        "parentId": "UgzD6URxn90fsDUBhjp4AaABAg"
+      },
+      {
+        "author": "@NickP333",
+        "text": "⁠@realworldaudioThat’d be amazing if you were able to compare the 2 different amps with the different driver tubes. I wish you had the tine too! Send me one, and I’ll refurbish one of em to your specs of course, and you can do another one. We’ll compare notes on a livestream. It’s a great idea 😂",
+        "published": "2025-04-04T09:09:22Z",
+        "parentId": "UgzD6URxn90fsDUBhjp4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@NickP333 Nick, that's a superb idea! I'll send you one :)",
+        "published": "2025-04-04T18:47:25Z",
+        "parentId": "UgzD6URxn90fsDUBhjp4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxAJcPIavS3XpUZJah4AaABAg",
+    "author": "@williammeincke9071",
+    "text": "Hi Janos\nWhy havent anyone used the coupling caps in the tube amps, to make a 1st order high pass. Then for the bass using a interstage that already has a resistance and then combining that with a cap for a low pass. It seems like you can get such simple circuit, with the advantages of removing the speaker crossover completely.",
+    "published": "2025-03-22T20:02:21Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "It has been used in tube amps, especially back in the 40s, 50s. They do not do it commercially as in that case your set of amps will match only one speaker. That's a disaster for commercial viability. Also, barely anyone could afford multiple pairs of tube amplifiers to drive each channel. Historically we never had such a significant layer of exceedingly rich patrons who could afford so many million dollar systems as they do today. Adjust that for inflation, and that would have been the asking price for such an amplifier / speakers combo - that's the reason why they only has such systems in some theatres / concert halls, but not for any private individuals that I know of. The additional difficulty was that to do the crossover at the line level, for the bass, you needed inductors with super-massive inductance, at the order of 100H, which was very hard to make of that quality to have minimal capacitance back in the 40s - 50s.",
+        "published": "2025-04-01T03:31:46Z",
+        "parentId": "UgxAJcPIavS3XpUZJah4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugwwi3rqr28hzSQe-vJ4AaABAg",
+    "author": "@quantumjim45",
+    "text": "It's possible that the 'silver' screws were non-magnetic stainless steel. Not to say that brass wouldn't be preferable.",
+    "published": "2025-03-21T22:59:22Z",
+    "replies": []
+  },
+  {
+    "id": "UgzizUVeUhtJwm-xOQx4AaABAg",
+    "author": "@jimmiedean8035",
+    "text": "The Jano's show is awesome. 👌",
+    "published": "2025-03-21T21:35:07Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "YESS! :) Thanks Jimmie!",
+        "published": "2025-04-01T03:32:09Z",
+        "parentId": "UgzizUVeUhtJwm-xOQx4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgwvCZXbURiCmPAjmV94AaABAg",
+    "author": "@KD_Place",
+    "text": "The Neil Blanchard MLTL-6 are awesome. I just finished my build a week ago.",
+    "published": "2025-03-21T19:08:03Z",
+    "replies": []
+  },
+  {
+    "id": "UgzvSgsgR0fi_FRmiCx4AaABAg",
+    "author": "@pissywitspissywits1886",
+    "text": "I hat a few Al,Mg driver they where a bit harsh at volume of 85 dB with air coils then I changed those for a foil coil by Jantzen.\nLets put it like this my jaw dropped hollow graphic wow could listen to them from dusk till dawn not 30 min like before.\nand the placing those speakers like that in the photo kills the fc to mid/high\nAll transparency and holographic effects gone.",
+    "published": "2025-03-21T13:26:54Z",
+    "replies": []
+  },
+  {
+    "id": "UgyY8DxGaIx21TItavp4AaABAg",
+    "author": "@hugobloemers4425",
+    "text": "Hi Janos, Those are great recommendations regarding the details. But my recommendation for building a first speaker would be to take a full range unit, so you can leave the cross over network out of it. Then later you can upgrade it with a tweeter if you wanted to and learn about the cross over. I can see where you are coming from with the ST-70 and I am quite envious that those are unobtanium in Europe. (You could buy one from the US, but the EU is getting ever more tyrannical. When it comes to self importing stuff, I have cut my losses with that and I am not buying from overseas for now.) If you want to learn about building tube amplifiers, a single ended tube amp is about as simple as it gets. So I was kind of surprised you did not recommend that as first build. My recommendation for somebody with zero experience would be to build a single ended tube amp with and ECL82 or ECL86 (harder to get) or ECC81, 82 or 83 + EL84 or 6V6. Use an EZ81 as rectifier to keep it simple. I would say that restoring an ST70 is more complex than building such amp from scratch, and if you buy a good one ($$$) you haven't learned anything.",
+    "published": "2025-03-21T10:08:19Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Hi Hugo, indeed, the stereo 70 is only available for US DIYers... I wonder if there are similar vintage amps available in Europe. I do not think that would be the case, as Europe never experienced that kind of availability as US did for tube amps (there were over half a million units of the stereo 70 made!) Indeed, it is also my emphatic recommendation that first time speaker builders start with a single driver. In his case, he has already built the MLTL-4 and has already purchased the parts for the MLTL-6. He wanted to go for a single driver build, but my recommendation is to finish the MLTL-6 first, play around with it, play around with the amp, and then go for a single driver if he feels he need. I think one of the biggest pitfalls in audio is to build too many speakers too fast, and that results in not finding the strengths of any, and not being able to properly internalize the lessons from them.",
+        "published": "2025-03-21T20:51:02Z",
+        "parentId": "UgyY8DxGaIx21TItavp4AaABAg"
+      },
+      {
+        "author": "@hugobloemers4425",
+        "text": "@realworldaudio Hi Janos, no, there is no equivalent for the ST70. Some made it over to Europe, even new, but they don't come up for sale. Philips made amp kits but they always do stupid things that prevent it to become a success. So in this case they made an OTL amp with EL86 valves. I am sure it sounds fine but now you need an 800 Ohm loudspeaker that they made. I remember when I was a kid, they where worth nothing. But now if you can find an 800 Ohm speaker on eBay, you pay more for it than the amp. And if it is an 9710AM, it becomes crazy money.",
+        "published": "2025-03-22T06:39:14Z",
+        "parentId": "UgyY8DxGaIx21TItavp4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgzPfIdIYFsxzc5cl3F4AaABAg",
+    "author": "@oddingardleirvik4781",
+    "text": "This solution will always create a kind of  delayed response. It may be pleasent to listen to, but not accurate. If we want to reproduse the original sound, we should try to recreate the real kaos of sound.",
+    "published": "2025-03-21T10:01:50Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Indeed, the transmission line reproduction is very different from the \"accuracy\" type of reproductions. However, in my experience there is no universally exact reproduction of the original sound, the \"accuracy\" type speakers work well (often very well) only within extreme limitations to recordings and user preferences / hearing limitations. \nEach method does something well while failing at another aspect. I think our audio journey is about finding the reproduction mechanisms that give us what we are looking for and has alteration in areas that are not important on a personal level to us. Just like personal relationships, or food or drinks we love. It always comes down to personal preference. When something is touted as perfect, or entirely accurate, there's always a catch (or two).",
+        "published": "2025-03-21T21:03:01Z",
+        "parentId": "UgzPfIdIYFsxzc5cl3F4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxWMfR86el6lhzX6wV4AaABAg",
+    "author": "@Thiago_S..",
+    "text": "Oi Janos, \"c37 lacker\", maybe this deserve a separate video? 😊 I would be interested in hearing more about your experience with it, where to use, etc. It is brutally expensive. Thank you",
+    "published": "2025-03-21T07:57:45Z",
+    "replies": []
+  },
+  {
+    "id": "Ugz866QW2TDgTXmmHoN4AaABAg",
+    "author": "@NickP333",
+    "text": "An ST-70 is a fantastic idea. I helped a friend build an ST-70 kit years ago, and now he hand wires some beautiful looking amps. I still love that amp, and I think I’d be fine if that were my last amp.",
+    "published": "2025-03-21T03:31:26Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Interestingly, although the stereo 70 looks very industrial, it is the favorite amplifier of Nelli - it is the light of the tubes reflecting from the chrome surface, that is quite hypnotic. It has a very natural sound, perfect for non-mechanized music and I would also be happy with the stereo 70 as my last amplifier.  I installed a triode switch in mine, and that gave me two quite different sounding amps... I was always so startled how much the 3D presentation shifted when changed from UL mode to triode.",
+        "published": "2025-03-21T20:55:43Z",
+        "parentId": "Ugz866QW2TDgTXmmHoN4AaABAg"
+      },
+      {
+        "author": "@NickP333",
+        "text": "@    Nice! Yeah, Nelli! Mrs. RWA knows her stuff! I’ve never forgetten the story about Nelli positioning your Voigt pipes in a matter of seconds! 🔊🥳🎶 \n\nI had an ST-70 before I got my Quickies, (which are STILL at my buddy’s place 🤦‍♂️). I think I texted you a pic of my Quickies and VTA preamp a couple years ago? Is that right?! Years ago? lol The tubes certainly help in warming up the room a bit. \n\nYa know what’s odd, is that I’ve had my Tavish phono pre going into a Marantz 2220B I refurbished, running either my Tektons or my Fortes. I’ve gotten so accustomed to its sound, I really like it now. It brings me great joy. Anyway, I’d still love to build or refurbish a new ST-70. I would absolutely add a triode / UL switch. I’m thinking now of how I would do that to my Quickies. \n\nWhelp, let’s add that to the pile of projects! It’s nice to hear you say you’d also be happy with an ST-70 as your last amp. I, of course, trust your opinion, your experience, your knowledge, etc. very much so. Thanks very much, Janos! Please tell Nelli, I say, “Yay, Nelli! ST-70!” 🔊🥳 Please give my best to Machi and Kintaro as well. 🔊🥳🎶💨💜",
+        "published": "2025-03-21T21:45:42Z",
+        "parentId": "Ugz866QW2TDgTXmmHoN4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugw0hMzpxYflGP-Urf94AaABAg",
+    "author": "@NickP333",
+    "text": "Hey, Janos. 🔊🐱🐱🎶 This is a nice Thursday night surprise.",
+    "published": "2025-03-21T01:27:57Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Cheers Nick!!  ; )",
+        "published": "2025-03-21T01:34:36Z",
+        "parentId": "Ugw0hMzpxYflGP-Urf94AaABAg"
+      }
+    ]
+  }
+]

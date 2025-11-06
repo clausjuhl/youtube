@@ -1,0 +1,168 @@
+[
+  {
+    "id": "Ugyz3nI33P6phv4GZG54AaABAg",
+    "author": "@hagerman_amplification",
+    "text": "Janos, you are spot on in that channels need to be matched! Far more important to match channels than to nail RIAA perfectly, as this reduces brain fatigue attempting to compensate for any frequency response issues in real time.\n\nThe 47k loading resistor isn't all that important as it sits in parallel with MM cartridge, which is often on the order of 500 ohms. It does however, affect treble response (in conjunction with capacitive loading creating a ultrasonic peak). Some carts will prefer up to 100k (an old Shure V15) while others sound better at 20k (not so often). It's something you just have to try and every system is different. Turntable cable length plays a big part as well by adding parallel capacitance (keep as short as possible).\n\nIn terms of matching channels, the most important components to match are tubes (left/right), then capacitors, then resistors. If you use 1% resistors they will never be an issue. In my 4th generation Cornet I use 47.5k, 1.00k, 130k, 6.81k, 3.32k, etc. Capacitors are generally 5% tolerance for polypropylene, so can be worth hand matching these per channel. \n\nThere are a few unusual aspects of the Cornet circuit that is different from pretty much everything else out there. First is the 1k cathode resistor. You'll notice it has no bypass capacitor! Via degeneration this trick stabilizes the gain of tube and adds headroom (I first saw this done by Diego Nardi back in the 90's). Second unique feature is that the 6.8k / 47nF equalization network sits right on the tube output. This makes EQ very dependent on tube parameters, hence rolling tubes makes a very audible difference in tonality. It also greatly loads down the tube plate at higher frequencies, reducing gain by 20dB or so thereby greatly reducing Miller Effect on input capacitance. If this tube stage were to operate wide bandwidth (like most other phonostages) the loading capacitance seen by cartridge is greatly multiplied. But not in the Cornet! Input capacitance is probably lower than any other phonostage out there, about 10pF. This is the best way to get clear and open treble (not harsh) with an MM cartridge. Do NOT add capacitance, but go the other direction and make it as low as possible. Trust me on this. Same trick is applied to second gain stage.",
+    "published": "2025-03-14T22:26:32Z",
+    "replies": [
+      {
+        "author": "@trilhadoida1",
+        "text": "Hello! Congratulations on the content!!!👋👋👋 Would it be good to use a better input transformer? Which one should I use?",
+        "published": "2025-05-25T06:24:54Z",
+        "parentId": "Ugyz3nI33P6phv4GZG54AaABAg"
+      },
+      {
+        "author": "@hagerman_amplification",
+        "text": "@trilhadoida1 For an MC you would need a step-up transformer or a headamp.",
+        "published": "2025-05-26T03:35:58Z",
+        "parentId": "Ugyz3nI33P6phv4GZG54AaABAg"
+      },
+      {
+        "author": "@johnstuchlik5828",
+        "text": "Thanks for the explanation particularly about the plate load reduction of input capacitance.a lot of tube phono design I've looked at seem have lot more input capacitance than your spec.i wondered how you achieved that.would adding some series resistance between the plate and the riaa in first stage (like in coronet2)be a way to improve accuracy  when using certain tubes with rp at bit off or plate voltage somewhat different?",
+        "published": "2025-07-22T06:57:46Z",
+        "parentId": "Ugyz3nI33P6phv4GZG54AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugw23KcLMcYrzQAEe1p4AaABAg",
+    "author": "@eugenijusk",
+    "text": "Hi there, thanks for detailed and useful  analysis. Any ideas on external power supply (AC->DC) for Cornet3. In list we have very simple XP power 9VDC 2A",
+    "published": "2025-10-01T08:57:06Z",
+    "replies": []
+  },
+  {
+    "id": "UgzM2ZIQqI288QpGwoV4AaABAg",
+    "author": "@treperrys",
+    "text": "Maybe you can answer this question. No one else has been willing to. Why would anyone ask a 12ax7 (with a plate resistance of about 80k ohms **made even higher by the un-bypassed cathode resistor** which is in parallel with the 130k plate resistor for an stage output impedance of nearly 50k ohms) to drive 6.8K? That will only lead to a vertical load line, reducing the gain of the stage and causing more harmonic distortion. The RIAA filter's impedance should be something that the gain stage can easily drive, not \"choke on\" at the higher frequencies as the caps reactance reduces to almost nothing. Let the filter do the filtering, not the gain stage losing gain from being loaded down. The second stage is even worse.",
+    "published": "2025-08-13T02:35:23Z",
+    "replies": []
+  },
+  {
+    "id": "UgyWTGRTdgm_6MsZDpR4AaABAg",
+    "author": "@trilhadoida1",
+    "text": "Hello! Congratulations on the content!!!👋👋👋 Would it be good to use a better input transformer? Which one should I use?",
+    "published": "2025-05-25T06:25:08Z",
+    "replies": []
+  },
+  {
+    "id": "UgzUR5M6V4XkTZEmyLJ4AaABAg",
+    "author": "@frankgeeraerts6243",
+    "text": "Commercial products for phono amplifiers and other circuits use 0.25 watt resistors .\nJanos is wright to use a higher wattgae rsistor like the 0.5 and 1 watt resistors.\nSome resistprs also suffer from thermalmodulation distorstion  just like SS, tubes do not suffer from this harmfull issue ( mostly kept silent by commercial products )\nNotice that in the Hageman circuit the absence of a Capacitor  // to the oad rsistor at the input !.........that is often better sounding than with the cap .\nFor very small bvalues in caps I use Silver mica instead of Wima.\nPeople who rebuld vintage amplifiers with metal rersistor to replace those hated old carbon resistors often had to discover that the beautifull songbird has gone ............the nice tone of the amplifier is gone !\n\nMeasuring the value and matching  resistors is key for succes but do not forgat to do the same for the individula paire triode sections of the VALVES !\nFor the output capacitors ..............the king is often out our budget .....The SILCER FOIL rules here ....but hahaha so expensive !\nThe next best to my own experience are AN , copperfoil , paper in ioil capcitors , and my final,choice became the tinned copper from Duelund .\nUsing capcitors of differnet value and materials  in // is something to avoid if you following this old school solution .\nThey create different onalities in different frequency bands ..beware of being consious to be able to evalute the results...soimetimes it may work but often the gain is to pay for loss of harmony, serenity and coherence , esoecialy on female vocals .\n\nThey also create at their resonance frequencies witch are DIFFERENT for every cap new harmfull rersonances ..at those frequencies , capcaitance exhanges/shifts  its function as a capacitor for inductance/resistance ...",
+    "published": "2025-03-15T10:19:58Z",
+    "replies": []
+  },
+  {
+    "id": "UgyDlTNlOLTgfrDx2rp4AaABAg",
+    "author": "@frankgeeraerts6243",
+    "text": "Hello everyone , Janos mentionned also in a  reply he uses Kiwame ( carbon ) \nresistors , ....Yes these are great also in some applications..\nI use them often in the PS because they have a voltage rating of more than 700 volts......and are also usefull in cazthiode bias resistors , ..........mixing great brands of quality resistors gets you a sauce unlike the monochrome sonic print of only one type of components.\nSo often I see the extended use of Wima polyprop resistors ...while they are  \" good \"  they leave an polypropyline imprint , a veil on the music..........the usual commercial marketing uses them as a great argument to prompote products ( with cheaper components )\nThe secret of the sauce is the harmony of tatse and tone.........where the sum of the components is greatezr than the count of the components ...your ears will not lie and tell if the recepy is a succes . \n\nA/B tresistors  seem to be an old love affair , ..........................but they realy shine in tonality whaztever the critics may argue( and you can cook them to get rid of moisture , finishing with a drop of sealant _glue or nail polish )\nThey are NON INDUCTIVE !!!! most resistors are !\nDIY is the closed approach to learn to strive towards a desired result ........often outclassing commercial products , The marketing does want you to believe that only their genius skilled engineers can design that hyped market audio stuff ............and that is a LIE !\nSO try and experience .............your ears and the musical connection to your soul will  never lie !",
+    "published": "2025-03-15T09:32:09Z",
+    "replies": []
+  },
+  {
+    "id": "UgyTZwXSp3CWODpaQMF4AaABAg",
+    "author": "@NickP333",
+    "text": "I just did this exact thing for some guitar pedals I’m building. They’re all the same pedal, just 4 of them. Carbon comp tend to sound the best in these circuits. I was surprised to see that out of about a dozen of different values, both 5% and 10% tolerance, most of them measured within 1% or better. I know they tend to drift when in use, but starting out at 1% wasn’t bad.\nWhen it comes to audio applications though, I too prefer Kiwames, which test even better.",
+    "published": "2025-03-15T02:10:35Z",
+    "replies": []
+  },
+  {
+    "id": "UgyD4QJp7b5381opHt94AaABAg",
+    "author": "@Hellahifi",
+    "text": "Thanks so much for taking the time to make this awesome response/explanation Janos! Greatly appreciated 🍻",
+    "published": "2025-03-14T20:27:23Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "You are most welcome! : )",
+        "published": "2025-03-15T02:11:18Z",
+        "parentId": "UgyD4QJp7b5381opHt94AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxWH0opD0GlW40Qj0V4AaABAg",
+    "author": "@hugobloemers4425",
+    "text": "Hi Janos, what are your thoughts about the Tango LRC EQ network? The intention is to have phase linear RIAA EQ. Is this a critical improvement? Or does it have draw backs that negate the advantages?",
+    "published": "2025-03-14T16:09:14Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "As I have not heard it personally, I can only speculate. It is as good as the quality of the parts used - high quality inductor will yield a very nice result, and implementing with a low quality inductor will be quite poorer than a very good RC EQ. I had my Cornet in a fine system versus an LRC unit, and the Cornet was many steps better in every regard, especially musicality, PRAT, midrange coherence - a lot of those areas where the LRC should have shined. Even though that LRC phono was x30 more expensive than the Cornet and had a very nice C-core inductor.... so YMMW ;",
+        "published": "2025-03-15T02:09:56Z",
+        "parentId": "UgxWH0opD0GlW40Qj0V4AaABAg"
+      },
+      {
+        "author": "@EduardBroekman",
+        "text": "@realworldaudio Do you remember the tube complement the LRC unit had? I've been spotting multiple audio equipment which were able to coax great sound out of the 12AX7/6AX7, especially since it has great grid admittance qualities with high mu - essential to follow music nuance/transients and put them to a following stage. Now success is never down to 1 component (neither a choke or tube)... but I'm tempted to try a 12AX7 equivalent w round plates..",
+        "published": "2025-03-19T22:43:59Z",
+        "parentId": "UgxWH0opD0GlW40Qj0V4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgwEIiK6sfy0G9w3hYZ4AaABAg",
+    "author": "@frankgeeraerts6243",
+    "text": "Standard input ( MM) is indeed 47K ( long ago it was sometimes 50K or different )\nOne can instal a potentiometer at the input of 100K and listen until you find the best value for good reproduction with YOUR cartidge ............then replace the pot with the closed value resistors .",
+    "published": "2025-03-14T13:50:20Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Thank you Frank, yes, that is a wonderful thing to have, a pot to dial in the best resistance for the cartridge used. I'm glad you mentioned it.",
+        "published": "2025-03-15T02:05:08Z",
+        "parentId": "UgwEIiK6sfy0G9w3hYZ4AaABAg"
+      },
+      {
+        "author": "@NickP333",
+        "text": "Hey Frank. I believe the EAR 834p, by the late great Tim DeParavicini had an input of 51K. \nThat potentiometer trick has made my life so much easier many times. You could of course use a resistive decade box, as well as a capacitive one. Horses for courses….I was actually kind of surprised just how many MM carts which say the input is 47K, sound “better” anywhere from 10K - 100K.",
+        "published": "2025-03-21T02:13:06Z",
+        "parentId": "UgwEIiK6sfy0G9w3hYZ4AaABAg"
+      },
+      {
+        "author": "@NickP333",
+        "text": "Hey Frank. I’m glad to have found one of your comments easily and quickly. I have a question regarding ST70 amps, if you don’t mind, of which I had a short conversation with Janos about the 7199 driver tubes and possibly replacing them with 6U8’s. Rather than rewrite the entire thing, I’ve copied and pasted parts of it for you. I even wrote, I’ll ask Frank…haha! Many thanks in advance. Here it is below: \n\nI wrote the following to Janos, Frank: “Hi Janos. As far as leaving an ST-70 stock, the 6U8 seems very similar to the original 7199 driver tubes. (Plus, I have a decent little stash of 6U8’s, my old HH Scott amp uses them) I may have a couple 7199’s somewhere, but if not, I looked at the data sheets, and the 6U8 seems to just need a couple wires moved from what it would be with the 7199. From what I’ve read, people claim that after doing this mod, the 6U8 sounds extremely similar to the 7199, if not better? \n\nDo you know if there’s any truth to this, or have any experience with the 6U8 and its sound signature? Thank you in advance” \n\nAgain, thank you in advance, Frank.",
+        "published": "2025-04-24T14:01:43Z",
+        "parentId": "UgwEIiK6sfy0G9w3hYZ4AaABAg"
+      },
+      {
+        "author": "@frankgeeraerts6243",
+        "text": "@NickP333 Hi Nick, a bit late , sorry ....\nYou can use a ECF82 ( european equvalent )for a 6U8 tube....the europeans tubes are generaly better quality and sound more neutral , taste of tonality is personal...\nto replace the 7199 you can also use the 6GH8 ( rca ) but i think you need a conversion socket to plug in the 6GH8 ....!?\nThe russian copy sold as 7199 is not the same as the original american 7199 , beware !\nAny input/driver tube will create a sound toghether with the output tubes...so you may try it out by combinations of both if possible...\nECF82/6U8/6GH8 must be sreened and selected for good results !!!!\nGood tubes are  RFT 34 sold also asAEG and other brand names, ,the original Philips/mullard EL34: the old nos ( real not JJ ) TESLA EL34/E34L ( not the E34 from JJ ! ) and some others like the 6CA7 ( US fat boy ).....New production tubes , I do NOT know I don't use those new production tubes as long as I have genuine old productions...\nHave a nice day Nick",
+        "published": "2025-05-02T09:08:12Z",
+        "parentId": "UgwEIiK6sfy0G9w3hYZ4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgwKQEaGp1Pw0ezh-bp4AaABAg",
+    "author": "@kubockferre5532",
+    "text": "finally i found carbon film resistors at mouser in canada ,i wrote this in google cause mouser dont show carbon film  resistor in their site in canada,their site is not up to date,",
+    "published": "2025-03-14T12:46:18Z",
+    "replies": [
+      {
+        "author": "@frankgeeraerts6243",
+        "text": "Use Tackman carbon .........or tantalum ( AN or Shinkoh ) but they are very expensive !   \nDo  NOT  make the mistake touse high precision resistors .....they do NOT sound GOOD !\nThe quality of the RCA input sockets is also important ......the good ones are also expensive !\nMatching resistors  is OK , but do not forget to MATCH every pair of triode sections !\nSmaller values of the end filter capacitors do filter better high frequency debris and noise than the bigger ones .........sometimes less is more ! \nOr if you have BG nonpolar caps they cn be run in Super E configuration , NOTHING can beat those ............( after longtime burn in )\n\nHave a nice day",
+        "published": "2025-03-14T13:47:39Z",
+        "parentId": "UgwKQEaGp1Pw0ezh-bp4AaABAg"
+      },
+      {
+        "author": "@kubockferre5532",
+        "text": "Thank you but i asked the question for my amp, preamp  in general,i want to going back  cause it sounds better than metal film  ,i made a phono stage with mcintosh shematic c-21 since 20 years ago \n,have a good day@frankgeeraerts6243",
+        "published": "2025-03-14T15:12:21Z",
+        "parentId": "UgwKQEaGp1Pw0ezh-bp4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "That is so odd.... lately when I ordered from Parts Connexion, I got the parts from the PcX Canada! (About 6 mo ago.) They do have a nice selection of the KOA Speer (also called KIWAME), and also Takman an AN resistors that Frank mentioned. You can get the Takman / AN for the RIAA EQ resistors, and for the rest use the KOAs (like cathode resistor, plate load). PcX does have a resistor matching service, so you can order a pair of matched Takman, no need to buy a set of 10 that would break the bank, and likely you still would not find a close match.",
+        "published": "2025-03-15T02:16:12Z",
+        "parentId": "UgwKQEaGp1Pw0ezh-bp4AaABAg"
+      },
+      {
+        "author": "@kubockferre5532",
+        "text": "@realworldaudio finally i found carbon film resistors at mouser in canada ,i wrote this in google cause mouser dont show carbon film  resistor in their site in canada,their site is not up to date,\r\n\r\n\r\n\r\n\r\nRépondre",
+        "published": "2025-03-15T02:23:34Z",
+        "parentId": "UgwKQEaGp1Pw0ezh-bp4AaABAg"
+      }
+    ]
+  }
+]

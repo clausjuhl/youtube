@@ -1,0 +1,645 @@
+start,duration,text
+0.56,5.88,hi this is yanos It's audio and this
+3.639,4.08,video is for Brandon and I'm answering
+6.44,5.64,his question
+7.719,10.201,about resistor matching for the Cornet
+12.08,8.64,3 and uh so he was wondering about uh
+17.92,5.56,which resistors to match because in one
+20.72,8.0,of my previous videos I mentioned that
+23.48,9.72,uh matching resistors uh in the rear
+28.72,8.519,circuit is quite important to have a
+33.2,6.6,nice balanced sound and um I would say
+37.239,5.48,even if you don't match them closely
+39.8,7.72,probably it will be okay but
+42.719,7.601,uh u i really prefer to match the uh
+47.52,5.16,resistors for the Left Channel and right
+50.32,7.32,channel on in the rear circuit as
+52.68,8.039,closely as possible because that defines
+57.64,6.28,the EQ curve that defines the tone the
+60.719,6.241,tonality of the channel and if there's a
+63.92,7.04,big difference between the two channels
+66.96,8.36,then uh it can be quite
+70.96,8.12,um bothersome or or quite strange or
+75.32,6.479,have weird effects weird Sonic effects
+79.08,4.999,so it's best to keep the values as close
+81.799,5.121,to each other but he was asking like
+84.079,5.441,which are these resistors and how to
+86.92,6.76,keep do that so that's what I'm going to
+89.52,7.16,do in in this video so here I have uh uh
+93.68,6.2,he was asking about the Cornet 3 so he
+96.68,5.56,he has the circuit board for cornet 3
+99.88,5.44,and he's populating it with resistors so
+102.24,6.559,I'm looking at the Coronet 3's manual
+105.32,6.96,and I'm scrolling it down to the so that
+108.799,7.881,that's how it looks when you finished it
+112.28,8.0,and um and what we are going to look at
+116.68,5.84,is the schematics
+120.28,6.439,so in the schematics here we have the
+122.52,7.799,input and this is your 47k input
+126.719,6.081,resistor and uh that this defines the
+130.319,6.64,input impedance of your
+132.8,8.2,amplifier and um
+136.959,6.681,eventually um you could match this if
+141.0,5.64,you want to but it it won't really make
+143.64,5.679,a big difference like within 5%
+146.64,6.52,tolerance that's fine so if you just get
+149.319,8.28,a gen generic pair of 47k resistors it
+153.16,6.84,will be fine as well but um but
+157.599,5.521,eventually here you will notice a big
+160.0,5.599,difference if it's like 47k or
+163.12,7.479,48k 49
+165.599,7.401,50k uh now the biggest trick is that uh
+170.599,5.681,when you buy resistors especially for
+173.0,5.519,these resistors like a like that 47k
+176.28,5.8,resistor which is like a tiny like a
+178.519,5.961,quar watt or or or half a WT resistor
+182.08,5.079,these are just pennies each really
+184.48,6.24,really cheap and and the best way to
+187.159,4.761,match them is just get five or 10 of
+190.72,3.92,these
+191.92,4.76,resistors and and even then it will be
+194.64,7.12,just like a dollar or
+196.68,8.919,$2 in price uh unless you go for some
+201.76,6.679,crazy resistors like some um a note
+205.599,5.241,tantalums or something like that then
+208.439,7.52,yes you definitively just want to buy
+210.84,8.679,just a pair and have the company who
+215.959,8.56,sells it match them to you because
+219.519,7.761,uh um you if if you spend that much
+224.519,5.36,money on it it it's better to have them
+227.28,6.84,just match them as closely as
+229.879,5.881,possible uh just in case just in case uh
+234.12,3.6,just in case that you don't want
+235.76,5.28,something here that is like let's say
+237.72,6.239,one resistor 45k and another one
+241.04,6.479,49k that the difference between the two
+243.959,6.681,channels would be very much audible
+247.519,6.56,however uh and and and here the point is
+250.64,6.48,not to get exactly
+254.079,5.081,47k because the exact value that you
+257.12,5.96,need here depends on your
+259.16,9.879,cartridge so most moving magnet
+263.08,8.32,cartridges are just 47k output but but
+269.039,4.561,depending on on your specific cartridge
+271.4,6.6,you can play around maybe you can have a
+273.6,7.4,set of resistors going from 30k to 60k
+278.0,7.24,and you can try different values and you
+281.0,7.36,will find that uh in most cases the the
+285.24,6.6,47k is just a guide
+288.36,7.64,number it might be in your case that 45
+291.84,7.4,works the best or maybe 51 or even 30 or
+296.0,6.479,60 who knows and it's it's it's really
+299.24,5.56,something thing that I would recommend
+302.479,4.641,to play around with when you have your
+304.8,5.239,whole system optimized already
+307.12,5.32,everything is well broken in you've been
+310.039,4.241,listening to your system for thousands
+312.44,5.039,and thousands of hours you are
+314.28,5.8,intimately familiar with everything and
+317.479,6.081,everything is stable and then start to
+320.08,5.2,play around with this resistor and then
+323.56,4.24,that's really crucial that only play
+325.28,5.88,around with this once you already have a
+327.8,5.76,cartridge and your turntable set for
+331.16,4.96,you uh because if you're are going
+333.56,7.52,through cartridges trying out different
+336.12,9.359,ones just leave it at 47k or 46k or 49
+341.08,9.92,or 51 45 it doesn't matter what between
+345.479,8.601,the 45 and 51k range everything will
+351.0,6.319,generically ma while match the generic
+354.08,6.399,moving magnet output
+357.319,6.041,level uh so here the the exact value
+360.479,6.961,that it's 47k doesn't matter anything
+363.36,7.679,between 45 and 51 will work and it will
+367.44,6.199,be up to you which one will match your
+371.039,5.921,cartridge the best that's that's for the
+373.639,6.881,last to try out in the beginning what I
+376.96,7.679,recommend is just buy like a 10 pack of
+380.52,8.32,47k resistors measure them with your
+384.639,7.56,meter and and just put in uh the closest
+388.84,6.919,matched pack in here and one trick is
+392.199,6.881,that when you get by 10
+395.759,6.401,resistors uh they they at least when you
+399.08,5.08,buy for example from dig key or Mouser
+402.16,5.439,and I'm mentioning this because Brandon
+404.16,6.12,is also here he lives on the same island
+407.599,5.841,where I live here in the United States
+410.28,6.84,and uh and he also has access to these
+413.44,6.479,uh suppliers as well and and when when
+417.12,5.4,Mouser and digy ships you sends
+419.919,4.601,resistors they always
+422.52,6.32,come
+424.52,7.799,uh in in a in a real so that uh the
+428.84,6.72,resistors NE to next to each other were
+432.319,6.121,manufactured one right after the other
+435.56,4.84,so it means that Whatever paste whatever
+438.44,5.479,film whatever
+440.4,6.28,material was produced for that batch
+443.919,5.321,that was baked to the consecutive
+446.68,5.16,resistors and even if it says let's say
+449.24,6.359,like a a 5%
+451.84,6.919,resistor it's almost a guarantee that
+455.599,5.88,seven resistors out of the 10 will be
+458.759,4.601,like within 1% tolerance to each other
+461.479,6.601,and you will find that there is three or
+463.36,6.519,four resistors which are like uh almost
+468.08,4.239,exactly the same value sometimes like
+469.879,5.201,within 0.1%
+472.319,7.241,tolerance and and and this is something
+475.08,7.04,much more important uh just to get
+479.56,4.4,this is something very easy I would say
+482.12,4.68,I I said it wrongly not much more
+483.96,6.199,important this is just very easy that
+486.8,6.6,you can just easily uh match it for
+490.159,7.401,yourself what I do for myself when I buy
+493.4,6.84,resistors like 47k or 1K here these are
+497.56,5.8,really common values and for myself I
+500.24,6.16,always keep a bunch on hand and I order
+503.36,4.959,like from the 47k like a 50 pack you
+506.4,4.88,don't need to do that just order a 10
+508.319,6.52,pack and when I get the 50 pack I get my
+511.28,6.439,meter when I received it and I measure
+514.839,5.241,each resistor in the real I don't take
+517.719,4.76,don't break the Reel apart just me
+520.08,5.879,measure each one on the Reel and write
+522.479,6.081,down the values on the Reel what what I
+525.959,4.801,measured exactly for each one of them of
+528.56,6.959,course you won't have enough space to to
+530.76,8.72,write 47 + three digits just write like
+535.519,7.161,the the last two digits of your meter by
+539.48,5.44,by each uh resistor or you can put like
+542.68,3.52,a sticky tape onto each resistor with
+544.92,6.359,the actual
+546.2,8.8,value and uh and you you will often find
+551.279,6.281,that you have basically from the 10
+555.0,6.68,resistors you have at least three
+557.56,9.6,matched pairs or four in
+561.68,8.159,general um so after that this this 1K
+567.16,6.48,resistor you don't have to really super
+569.839,6.401,closely match it but you can 1K here you
+573.64,5.52,don't have to but you can but uh
+576.24,6.76,generally this 1K is a very generic
+579.16,6.48,value and I would say just order like 10
+583.0,6.76,of these resistors and you will
+585.64,6.04,find uh their pairs that will match
+589.76,5.48,right away so you don't match this
+591.68,6.56,resistor this 1K at the grid this is the
+595.24,6.12,grid stopper you don't match this to the
+598.24,5.719,cathode resistor which is which is R9 so
+601.36,5.24,R8 and R9 you don't measure this
+603.959,5.641,together you don't match them together
+606.6,6.479,but you match the R8 of the Left Channel
+609.6,6.96,to the R8 of the right Channel and then
+613.079,5.481,R9 of Left Channel you match it to R9 of
+616.56,5.24,right
+618.56,7.2,Channel and uh in general for every
+621.8,6.719,resistor just match them between right
+625.76,5.12,and left Channel keep them the same and
+628.519,7.641,and if it's a little bit different even
+630.88,8.84,like 5% to 10% different than what these
+636.16,9.76,values are here for these resistors like
+639.72,8.4,R7 R8 R9 r10 it doesn't really matter it
+645.92,6.919,won't impact
+648.12,7.159,the the uh the EQ of the sound now
+652.839,7.361,however we are going here
+655.279,8.401,R1 now this is part of the r eqs circuit
+660.2,6.879,now this is our first truly crucial
+663.68,8.56,resistor so you want this to be like as
+667.079,7.281,close to 6.8k as possible if it's like
+672.24,5.36,6.75 or
+674.36,3.24,6.9 or
+678.079,9.56,6.7 all of these will work and uh but if
+683.16,8.2,it if it's a little different from
+687.639,5.64,6.80 0 then it's going to be the rear
+691.36,6.76,Curve will be a little bit different
+693.279,10.641,from uh what is published in uh uh for
+698.12,8.92,the uh Pho stage however it doesn't mean
+703.92,6.0,that when you get the publish DQ curve
+707.04,5.76,the one that Jim designed the Cornet 3
+709.92,6.24,for it's not guaranteed that this will
+712.8,8.039,be the best with your system because
+716.16,8.0,your system also has its own e Q
+720.839,6.361,characteristics and uh and if your
+724.16,5.359,system for example has a little bit more
+727.2,4.639,in certain frequencies then if the Ria
+729.519,4.521,cuts a little bit more in there then it
+731.839,5.281,will be more balanced
+734.04,6.96,but it's also a thing that different
+737.12,7.32,labels like RCA Emi Deca they have
+741.0,7.16,different eqs so if you don't have this
+744.44,5.72,exactly 6.8k but let's say you have like
+748.16,7.16,6.7k or even
+750.16,8.4,6.6k it will still sound fine just that
+755.32,6.6,uh maybe your system now will have a
+758.56,7.12,preference to Emi instead of RCA records
+761.92,6.24,or you will start to hear some something
+765.68,5.279,like that but by no means will it be
+768.16,5.84,broken or anything however what I
+770.959,6.0,recommend is that to keep it like
+774.0,7.32,6.6 exactly for both channels or
+776.959,7.521,whatever you receive from from the as in
+781.32,5.04,in your shipment of resistors don't fret
+784.48,4.28,about it don't
+786.36,4.4,worry uh just make sure that left
+788.76,4.8,Channel and right channel is the same
+790.76,6.92,because the only thing that is truly
+793.56,7.16,bothersome is if that your record like
+797.68,5.56,one channel sounds right and the other
+800.72,4.799,channel sounds wrong and the two don't
+803.24,4.839,mix and match that's that's the
+805.519,4.721,only difficulty I mean the only problem
+808.079,5.401,you can go
+810.24,6.44,wrong with with a resistor and capacitor
+813.48,6.719,upgrade if you mismatch the two channels
+816.68,5.959,in the r circuit so the same same thing
+820.199,6.08,goes for the capacitor values if it's
+822.639,8.64,not exactly 47 nanad but
+826.279,8.601,46.5 or 46 or 48 don't worry it will
+831.279,6.721,work fine uh just make sure they are as
+834.88,8.079,close to in the between the two channels
+838.0,7.759,as possible so these two here so C7 and
+842.959,7.88,R1 these are the ones that you want to
+845.759,8.08,keep just I would say within 1% between
+850.839,5.281,the two channels for the resistor it
+853.839,5.161,will be easy for capacitor it might be
+856.12,5.519,something harder a lot harder to do but
+859.0,6.44,you see here there's also one more 47
+861.639,7.961,nanofarad cap for C8 this is just as
+865.44,8.6,crucial as C7 so basically you can just
+869.6,6.479,buy a bunch of 47 nanofarad caps uh
+874.04,5.88,depending on the quality you buy maybe
+876.079,8.0,here you can also buy 10 of these and
+879.92,7.32,you will need eight for the two I mean
+884.079,8.801,you will need four for the two channels
+887.24,9.0,and you will have plenty of um chance to
+892.88,6.319,get the right value one for I mean to
+896.24,5.599,match the values for the two channels
+899.199,5.401,and here R12
+901.839,6.201,470k this is also part of the RAR
+904.6,5.2,circuit you want these two also matched
+908.04,4.479,as closely between left and right
+909.8,6.719,channels as possibly the grid stopper
+912.519,7.161,here that's also part of the r but not
+916.519,5.0,as critical but but hey you will be able
+919.68,7.04,to match this
+921.519,10.401,easily because you are using need 1K for
+926.72,8.52,R8 1K for R9 so you will have enough 1K
+931.92,6.8,resistors to get this matched as well
+935.24,6.48,and of course here it uh the cathode
+938.72,7.4,resistor of the second tube is also 1K
+941.72,9.64,so you have a lot of 1K resistors just
+946.12,9.76,buy at least 10 of them or more maybe 20
+951.36,9.039,and uh and then you will have very
+955.88,5.759,easy uh time to match resistors between
+960.399,4.841,the two
+961.639,6.361,channels and here we have this 3.3k and
+965.24,7.32,one one n NF this is also part of the
+968.0,8.24,Ria but that's like Jim's secret uh um
+972.56,5.839,extra curve that that's for the 50 khz
+976.24,6.24,extension of the Ria he has a paper on
+978.399,7.201,it you can read about it now there's not
+982.48,5.76,many people if if you have like really
+985.6,6.239,extended hearing you you you can hear
+988.24,7.039,like a a above 16 khz very easily then
+991.839,5.641,matching this even then I would say it
+995.279,4.601,it won't be critical because our hearing
+997.48,6.2,is not that acute at those high
+999.88,7.879,frequencies if you have like a like a a
+1003.68,6.519,few DB uh deviation at at 40 KZ
+1007.759,4.841,happening I don't think there's a single
+1010.199,3.721,human on the planet who can tell any of
+1012.6,4.64,the
+1013.92,6.44,difference so so basically these
+1017.24,7.76,resistors and capacitors which are here
+1020.36,7.559,in in this area or sorry here in in this
+1025.0,7.12,Square so basically
+1027.919,7.52,R1 C7 R12
+1032.12,6.76,r113 these are the ones that are most
+1035.439,5.48,critical so match these very precisely
+1038.88,5.0,and try to match them as close to the
+1040.919,5.961,value shown here as you can if not don't
+1043.88,7.2,worry about it the important part is
+1046.88,6.039,between right and left match them wow
+1051.08,4.28,and now I'm going
+1052.919,6.681,to going
+1055.36,6.72,to go to Mouser Electronics because
+1059.6,5.4,Mouser they have oh there it is Kash
+1062.08,8.08,pair so if you just type in here kashir
+1065.0,9.0,today search and then it will give you a
+1070.16,7.12,list look at that carbon film resistors
+1074.0,6.44,througho so I use their carbon film
+1077.28,5.879,resistors you can click on on it or you
+1080.44,6.28,can just type in Kash PA carbon film you
+1083.159,6.321,will get it it will bring you here and
+1086.72,6.8,now we are there and you just choose
+1089.48,8.8,6.8k so let's just hunt for that 6.8k
+1093.52,9.039,resistor how you do it just click on the
+1098.28,7.0,6.5k and then also click on inst stock
+1102.559,5.321,can you see it maybe you cannot okay now
+1105.28,5.0,now you can see it so you can also check
+1107.88,7.0,that instock box
+1110.28,4.6,there and then click on apply
+1116.36,5.92,filters and then we see that there are
+1120.28,5.44,the
+1122.28,8.12,selections and then when you look this
+1125.72,8.92,is like 5% tolerance 5% 5% so it seems
+1130.4,7.04,that all of their selections are just 5%
+1134.64,6.159,tolerances and and here just check that
+1137.44,5.56,the minimum order is like one because
+1140.799,4.321,sometimes you can see when it's like a
+1143.0,5.32,really good deal but it says minimum
+1145.12,5.52,"order like 10,000 resistors then yeah no"
+1148.32,5.52,you don't want to do that because it's
+1150.64,3.2,just what do you do with
+1154.0,9.2,"9,998 uh but look at that 12 cent per"
+1158.72,7.16,resistor and and these are my my choice
+1163.2,6.24,resistors for resistor upgrade the quash
+1165.88,5.88,pair carbon films and it's important
+1169.44,4.4,just get the carbon film from kashper
+1171.76,6.0,not their metal
+1173.84,8.0,film uh because uh like the carbon
+1177.76,6.32,films they they I think they have and
+1181.84,6.36,Carbon Composites or carbon films they
+1184.08,8.4,have uh the most natural tonality they
+1188.2,7.599,have really kind nice and warm and
+1192.48,6.96,natural sound and the metal films have
+1195.799,7.24,that analytical dead cold sound and and
+1199.44,6.68,what gave the carbon films in the past a
+1203.039,6.52,wrong name or a bad taste to them was
+1206.12,9.679,that over a time they uh tended to
+1209.559,9.521,become noisy so or or drift in value if
+1215.799,5.921,uh but they drift in value when uh when
+1219.08,5.0,the amplifier overheats and the circuit
+1221.72,5.52,board overheats and basically you are
+1224.08,6.719,cooking and baking the resistors and by
+1227.24,5.6,baking them you change them to become a
+1230.799,5.401,different value because we when you cook
+1232.84,7.36,a resistor Beyond its heat tolerance it
+1236.2,6.2,will change its resistance Over time
+1240.2,5.2,however these Kash pairs are really high
+1242.4,5.36,quality nice very wellmade carbon film
+1245.4,5.48,resistors and in this circuit they are
+1247.76,7.399,not going to get cooked and uh they are
+1250.88,7.32,also super low noise uh metal film
+1255.159,6.161,technology was like a really big b break
+1258.2,7.64,through in like really low noise floors
+1261.32,10.16,compared to some cheap carbon film
+1265.84,8.76,resistors in the past but uh but but but
+1271.48,5.76,these are as quiet as it gets you won't
+1274.6,6.199,get any advantage in in the noise floor
+1277.24,6.96,with a metal film resistor just what you
+1280.799,6.641,would get is just a I would say ruined
+1284.2,7.64,tonality so stick with carbon film I
+1287.44,6.56,have uh for myself I've what I did and
+1291.84,5.16,this I can recommend for everyone who
+1294.0,6.48,works with amplifiers I have a series of
+1297.0,6.2,these coash pairs for myself for all
+1300.48,7.16,different values and I have 50 of them
+1303.2,8.359,or 100 and I have them in a in a in a
+1307.64,6.32,drawer and I have like each values maybe
+1311.559,4.641,like going like in the kilm range and I
+1313.96,6.079,have them in a Ziploc bag and I write it
+1316.2,6.8,that's kilo range half res resistors and
+1320.039,5.24,then 10 kilm range half resistors and
+1323.0,5.36,and whenever I need one I just grab the
+1325.279,6.201,right bag open it up and then flip
+1328.36,6.199,through them I put them through like
+1331.48,6.36,increasing resistance and I grab a
+1334.559,6.761,sleeve and I have like everything like
+1337.84,6.92,uh pre uh measured and what you will
+1341.32,7.0,notice is that these Kash pairs
+1344.76,6.12,uh uh just grab it so when you receive
+1348.32,5.04,it it they will be on a roll and just
+1350.88,5.039,start measuring one resistor next to the
+1353.36,5.12,other and what I found with these quash
+1355.919,5.64,pairs is that there's like 50 resistors
+1358.48,5.24,in a row and and most of them are the
+1361.559,5.041,same value so for
+1363.72,6.8,example this one is called like
+1366.6,7.64,6.8k so the the pack I get maybe it
+1370.52,6.6,might be like 6
+1374.24,7.88,71k and and basically all of the
+1377.12,7.6,resistors will be 6 71k so it the 5%
+1382.12,5.28,means that what you
+1384.72,8.0,receive the value of the resistors will
+1387.4,9.24,be within 5% of that nominal 6.8k that
+1392.72,6.959,you put your order for however each of
+1396.64,6.88,the individual resistors I've noticed
+1399.679,6.641,that most of the time they within
+1403.52,5.44,0.1% of each
+1406.32,4.88,other and um
+1408.96,5.719,and I just measure a couple of the
+1411.2,6.0,resistors uh to make sure that that I'm
+1414.679,5.081,uh that all of them are keeping it
+1417.2,4.52,measure both ends of the Reel measure a
+1419.76,4.88,couple inside the Reel and then you will
+1421.72,5.959,find sometimes maybe you you find a bad
+1424.64,6.159,batch where there's a bigger variability
+1427.679,5.24,but I never found greater than 1%
+1430.799,6.0,variability within a batch for these
+1432.919,8.441,squash pairs so even if you don't have
+1436.799,7.561,a a high quality multimeter DMM to
+1441.36,4.96,measure them just get a reel of coash
+1444.36,4.64,pairs maybe like 10
+1446.32,4.68,resistors and and I'm saying 10 because
+1449.0,5.159,you see when you order 10 there's a
+1451.0,7.279,massive price big so basically from 10
+1454.159,7.321,12 cents each if you buy one if you buy
+1458.279,6.321,10 then the price drops to six cents
+1461.48,7.319,each so it's half price so basically you
+1464.6,6.6,get 10 resistors for the price of five
+1468.799,6.201,that's why it's a good idea always to
+1471.2,8.4,get 10 and then with the 10 you always
+1475.0,7.559,have that uh ability that most of the
+1479.6,6.319,resistors will be like within easily
+1482.559,6.6,within 1% of each other and and you see
+1485.919,6.281,if you buy 10 it's still 60 cents so
+1489.159,5.12,less than a dollar and uh and these are
+1492.2,5.839,really nice quality
+1494.279,4.601,resistors so I would say go ahead with
+1498.039,4.36,that
+1498.88,6.84,and uh with Mouser just uh select the
+1502.399,7.961,different uh values you can go back like
+1505.72,8.04,now we have 6.8k resistance set and uh
+1510.36,6.6,and then we have this here we can put in
+1513.76,5.36,like buy 10 and then you click on buy
+1516.96,4.92,and it puts it in your
+1519.12,7.88,cart uh and then
+1521.88,8.399,to you can unclick the 6.8k filter by
+1527.0,5.48,clicking the X there and then we can
+1530.279,8.441,click on the next value and let's say
+1532.48,11.64,you can go for the 1K 1K value apply
+1538.72,8.4,filters and then it we can browse the 1K
+1544.12,6.159,resistors and here it also shows you
+1547.12,6.799,like the power rating like quarter watt
+1550.279,7.241,half a watt or one watt I would say like
+1553.919,7.24,uh for most of these resistors like uh
+1557.52,6.639,let's just go back where was I
+1561.159,5.921,here we were here so most of them
+1564.159,5.201,quarter watt will be plenty but I would
+1567.08,5.24,say for the 1K
+1569.36,6.16,resistor uh I would recommend use the
+1572.32,4.959,one watt so basically use one one watt
+1575.52,5.6,resistor values
+1577.279,7.0,here um and then of course you can use
+1581.12,6.36,the same one watt here for the R8 and
+1584.279,6.561,r113 which will be a total Overkill but
+1587.48,5.88,you're going to get get a 10 pack anyway
+1590.84,5.6,and it will be still probably cheaper
+1593.36,8.319,than just buying an extra 10 pack of
+1596.44,8.119,quarter Waters there uh also the r10
+1601.679,6.6,these ones you also need to have them
+1604.559,6.281,with heavier voltage the 130k
+1608.279,6.441,resistors I think
+1610.84,8.28,uh at at least 3 watt or
+1614.72,7.92,so uh where was I where was I
+1619.12,9.919,yeah and um probably you will find three
+1622.64,9.519,wat resistors for that value as well and
+1629.039,8.921,um let's
+1632.159,10.361,see yeah and one more thing uh is that
+1637.96,7.48,um um Brandon also asked me about
+1642.52,7.44,matching the tubes the 12
+1645.44,8.04,a7s and U is there a need to match them
+1649.96,9.48,in this circuit and I say
+1653.48,10.4,no in my experience uh I for the past 15
+1659.44,7.599,years I stopped even testing the
+1663.88,4.639,tubes that I put in the Coronet it
+1667.039,5.36,doesn't
+1668.519,6.64,matter um I I never never ever run into
+1672.399,6.841,a case where the two sections were so
+1675.159,9.561,imbalanced with any 12 ax7 be it modern
+1679.24,9.799,made softe or RCA or GE or CS or
+1684.72,8.839,whatever it never ever presented any
+1689.039,8.36,difficulty or any Sonic change
+1693.559,6.84,whatsoever whether the the tube I put in
+1697.399,6.4,whether the the two sections were
+1700.399,5.561,extremely balanced and matched or all
+1703.799,5.201,over the place it doesn't matter it
+1705.96,5.64,won't make any difference and part of
+1709.0,4.96,the reason for that is that there's this
+1711.6,5.48,cathode follower
+1713.96,6.199,here and uh and the cathode follower
+1717.08,6.76,makes sure that the Coronet has a low
+1720.159,9.0,output impedance which makes the circuit
+1723.84,8.679,immune to imbalances in in the 12 vx7
+1729.159,5.721,sections now if you had or if you have a
+1732.519,6.16,phal stage that doesn't have a cathode
+1734.88,6.919,follower for the output
+1738.679,4.321,then uh then what happens is that the
+1741.799,4.681,output
+1743.0,7.72,impedance of your second tube or the
+1746.48,7.12,last stage is the one that sets the
+1750.72,5.64,output impedance that impacts heavily
+1753.6,6.799,the output impedance of your phal stage
+1756.36,6.76,and then matching that last stage
+1760.399,6.0,between left and right channel becomes
+1763.12,5.84,absolutely vital however here we have
+1766.399,6.52,the cathode follower and and that
+1768.96,8.28,creates a uniformly super low output
+1772.919,6.721,impedance for both channels and uh it
+1777.24,5.4,doesn't matter at
+1779.64,5.08,all I would say the only case where it
+1782.64,5.279,would matter would be this last tube the
+1784.72,6.36,12 au7 but only in case if you are
+1787.919,5.36,running Solid State uh
+1791.08,5.16,preamplifiers or if you run it directly
+1793.279,5.24,to an amp if you are running solid state
+1796.24,6.0,amplifiers which have very low input
+1798.519,6.441,impedance so if your input impedance of
+1802.24,5.6,what you are using with is super duper
+1804.96,7.36,low like 10 kiloohm or something like
+1807.84,9.16,that then yes I would make sure to match
+1812.32,7.64,the the 12 Au s sections closely
+1817.0,6.24,otherwise you will hear tonal imbalance
+1819.96,7.28,between the two channels but if you use
+1823.24,7.48,uh tube amplifiers then even matching
+1827.24,7.279,the 12 means absolutely
+1830.72,8.12,nothing uh so I think these are these
+1834.519,7.681,are my my hints for resistor matching in
+1838.84,5.64,Pho stages and of course if you watch
+1842.2,4.88,through and you are not Brandon and you
+1844.48,5.84,are working on other projects this is
+1847.08,5.68,true for every phono stage every vacuum
+1850.32,6.04,tube Pho stage and I would say not just
+1852.76,8.919,vacuum tube if you have a solid state
+1856.36,8.159,uh phos stage unit those resistors and
+1861.679,6.561,capacitors which are in the EQ circuit
+1864.519,6.561,you want to match them super closely
+1868.24,5.72,between the two channels and also the
+1871.08,7.719,same applies if let's say your solid
+1873.96,8.48,state Ria EQ calls for a 1.1k resistor
+1878.799,7.281,and if you put there a 1.05 K resistor
+1882.44,7.56,it will still work just its tone will be
+1886.08,6.479,slightly different from how the creator
+1890.0,6.2,of the amplifier or creator of the pho
+1892.559,6.681,stage imagined it but in your case it
+1896.2,8.24,actually might work even better than the
+1899.24,8.24,original 1.1 but I would say Do not on
+1904.44,6.56,purpose deviate from that value which is
+1907.48,8.0,published there because you never know
+1911.0,9.2,that your scenario your room your system
+1915.48,7.84,your speakers in which way deviate from
+1920.2,8.76,the Flatline because if if they deviate
+1923.32,8.0,one way and you you also deviate more
+1928.96,5.839,towards that Direction with the changes
+1931.32,6.68,in your Pho circuit then it will just
+1934.799,6.84,detract from The Sound
+1938.0,7.279,noticeably if you are very brave then
+1941.639,6.04,what I recommend is uh like
+1945.279,5.601,experimentation so for example here we
+1947.679,6.561,have that 6.8k
+1950.88,5.08,resistor then play around with it change
+1954.24,5.919,it to a
+1955.96,7.319,6.7k and change it to a
+1960.159,7.921,6.9k of course in both channels strictly
+1963.279,8.28,matched 6.7k pair and 6.9k pair and
+1968.08,7.68,listen and not just listen AB test on a
+1971.559,7.0,single record uh single LP single track
+1975.76,6.56,AB test no change it to
+1978.559,6.801,6.7k and then use it for half a
+1982.32,8.12,year uh put on all kinds of records
+1985.36,7.52,different labels uh uh etc etc etc and
+1990.44,4.52,then after like a couple of months maybe
+1992.88,5.12,a month if you listen to a lot of music
+1994.96,5.24,after a month change it to 6.9 and then
+1998.0,4.799,change and and listen to it you might
+2000.2,5.76,not even hear any difference whatsoever
+2002.799,6.6,but you will notice if you do this
+2005.96,8.0,extended listening that with the two
+2009.399,7.16,values 6.7 versus 6.9 versus 6.8 you
+2013.96,5.679,will have different records which you
+2016.559,6.96,will have a pre preference to listen to
+2019.639,6.481,which will sound the best for you and uh
+2023.519,6.0,and here actually we are entering the
+2026.12,7.399,Rand of the variable EQ phono
+2029.519,7.601,stages and that's when uh we realize
+2033.519,7.681,after a while that actually each label
+2037.12,7.0,has a different uh EQ curve for their
+2041.2,6.04,records which is optimal for that record
+2044.12,7.799,and sometimes maybe uh the person who
+2047.24,9.28,cut that record had the same R
+2051.919,7.281,EQ that is with with another label but
+2056.52,5.359,the way they Master it they may be uh
+2059.2,6.76,they Master specific frequencies in a
+2061.879,6.601,way that makes it renders it more
+2065.96,6.32,suitable with the different
+2068.48,6.32,Ria playback in your system than than
+2072.28,5.04,the standard Ria so so different EQ
+2074.8,4.52,playback than the standard
+2077.32,5.64,R and
+2079.32,5.44,um and yeah that's it so so I think this
+2082.96,6.6,is something that everyone can
+2084.76,6.24,experiment with it after a while and um
+2089.56,4.2,and and for
+2091.0,5.679,example anyway I don't want to give now
+2093.76,5.48,more advices because I'm hitting a 34
+2096.679,7.561,minutes and I think I have answered
+2099.24,8.76,Brandon's questions right now uh but and
+2104.24,6.72,there's a lot more that we can uh think
+2108.0,5.28,about what we want to do how we want to
+2110.96,5.44,upgrade our final stages and I'm going
+2113.28,6.44,to talk about later on so thank you
+2116.4,5.32,Brandon for your question and for the
+2119.72,4.92,buy me a coffee
+2121.72,5.92,donation and uh have a wonderful day
+2124.64,3.0,bye-bye

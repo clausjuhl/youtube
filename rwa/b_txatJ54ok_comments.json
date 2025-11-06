@@ -1,0 +1,133 @@
+[
+  {
+    "id": "UgyFAwnDnlacy1jWFxJ4AaABAg",
+    "author": "@violin-schwerin",
+    "text": "I'm going to build mine in November:)",
+    "published": "2025-09-04T17:28:36Z",
+    "replies": []
+  },
+  {
+    "id": "UgyqcCPRjQO-liEbXiN4AaABAg",
+    "author": "@mari2800",
+    "text": "Thank you for inspiration her is my build of the voight https://youtu.be/ganNXWZoCDA?si=it9-eSWK4836fPnB",
+    "published": "2025-08-30T19:22:05Z",
+    "replies": []
+  },
+  {
+    "id": "Ugx0cAX4rigXNVuFp4t4AaABAg",
+    "author": "@AntonS-k9d",
+    "text": "Still too much talking…",
+    "published": "2025-08-12T14:58:51Z",
+    "replies": []
+  },
+  {
+    "id": "UgzrmPzDhaYgVHeDKO94AaABAg",
+    "author": "@SteveWille",
+    "text": "Janos, your desire for a visual aid to express your point about Voigt pipes might beg for a Radar Chart. Some dimensions of the chart might be efficiency, dimensional volume, bass capacity, room flexibility, sensitivity to amp type, WAF (😁), and others to illustrate your point. It would then be interesting to compare different speaker types plotted on the radar.",
+    "published": "2025-04-28T17:37:24Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Thank you Steve, very good idea!  ;",
+        "published": "2025-05-01T01:03:29Z",
+        "parentId": "UgzrmPzDhaYgVHeDKO94AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxjKvj7t6eW2j3vZYV4AaABAg",
+    "author": "@JONDFH",
+    "text": "Im trying to design an active panels folded pipe with the fc8 but i dont know what would be the better front bafle width, i can go wider than your pipe but not that hight",
+    "published": "2025-04-25T14:13:56Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Hi Jon, there's no substitute for pipe height. Shorter height equals diminished bass extension, as the bass extension is tied to the wavelength, and wavelength is set. I do not recommend going significantly wider than the driver diameter as the driver stops working in pipe-mode, and becomes a bass reflex.  The only way to cu down the height is to fold the pipe. You can fold it many times, even seven or eight times.... so, even a half a meter tall speaker can be made with a 2-3meter long pipe, but it will be very very deep, about a meter or so deep. Also, each fold compromises the sound quality, and midrange becomes less and less natural with each added fold, while midbass becomes more and more prominent, and cabinet colorations exponentially more prominent.  There's always a give and take...",
+        "published": "2025-05-01T01:13:19Z",
+        "parentId": "UgxjKvj7t6eW2j3vZYV4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxFA1CJsdoRlm-Ixyp4AaABAg",
+    "author": "@davidzoller9617",
+    "text": "2 QUESTIONS:\nWhat would be the optimal range of Qts for a speaker driver to be suited for a voigt pipe? And connected to that question, wouldn't it be reasonable for a driver to look at the possible maximal Volume in a ported Box to help determine the volume of the voigt pipe, so also other parameters then only Vas get some consideration?",
+    "published": "2025-04-25T08:29:13Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Hi David, the optimal Qts would be about 0.4. Dpending on room / system, the range would be 0.2 to 0.45. Other than that, the Vas / volume has minimal impact, the drivers work very different in a pipe vs BR box, there's little to no portable experience basis between these two types. The other factor would be to make the pipe  as narrow as the driver cone itself, as in a significantly wider pipe the driver starts to work less as a pipe and more as a BR.",
+        "published": "2025-05-01T01:08:03Z",
+        "parentId": "UgxFA1CJsdoRlm-Ixyp4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugzi7rnbURRqYtHNjLt4AaABAg",
+    "author": "@EduardBroekman",
+    "text": "RE: Distances to other designs - you made a great point indeed:  a Voigt pipe is equally an expanding transmission line for a high Q driver and it's not far from a horn loaded, large vent reflex cabinet...  what I sort of miss in this conversation is that I'd start with (1) a musical amp that is able to  reach the (2) headroom and listening level for the space with that amp - minding that great amps sound louder and more dynamic with less wattage and (3) find the driver that is ideally suited to the Voigt and  efficiency/control to reach the levels while connected to the target amp - for example the driver may have to work without feedback controlling excursion...",
+    "published": "2025-04-24T08:48:35Z",
+    "replies": []
+  },
+  {
+    "id": "Ugx2UGZDEf8yIGxRbQB4AaABAg",
+    "author": "@seraphin_creates",
+    "text": "@ 1.19 \"the things we think we know are not the things that are required to reach our goals\" Hahahha... I don't have the experience to say if this is true for everything, BUT nothing sums up my 4 year journey in speaker building better than this golden quote!",
+    "published": "2025-04-23T21:11:42Z",
+    "replies": []
+  },
+  {
+    "id": "UgxafiGDAL5yEVGazqp4AaABAg",
+    "author": "@gerihifi",
+    "text": "You are back, cool 😊 Hope you are doing well!!! My Cube Audio Lotus TQWT double-folded are pretty unique...more will come. Voight Pipe very rarely seen also here in the quiet strong german DIY community. Would love tosee some serious projects. FULLRANGE can be magic, but as you said not for everyone looking for the perfect Audio System. I need both, full-range and tube gear for moderate listening volumes and multi-driver speakers with Class A for larger rooms and play louder. THANKS DEAR MENTOR FOR WELL THOUGHTED GUIDANCE, LOVE IT!!",
+    "published": "2025-04-23T16:52:31Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Awesome!!! Double-folded pipe :) :)-( Can't wait to hear about it, Gerald! We think along the same lines - a fullrange system, and a multi-driver system, each with a different flavor excelling in different areas.",
+        "published": "2025-04-23T23:50:46Z",
+        "parentId": "UgxafiGDAL5yEVGazqp4AaABAg"
+      },
+      {
+        "author": "@gerihifi",
+        "text": "​@realworldaudioIT is the best Full-Range I've heared so far for MY EARS 😊  IT is also a match in heaven with my Audio Note Meishu Tonmeister 300B and ELROG 300b Molybden tubes 😊",
+        "published": "2025-07-10T07:28:28Z",
+        "parentId": "UgxafiGDAL5yEVGazqp4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgyJAMkTxvRZ2-oYiit4AaABAg",
+    "author": "@robertpeterson8640",
+    "text": "I want to try mounting the driver on the angled side and mount the cabinet on the wall with the port venting to the ceiling and the driver angled into the room. Imaging would suffer, of course but my current speakers are successfully wall mounted.",
+    "published": "2025-04-23T12:47:10Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "I think it will work well with the pipes as well. However, you will certainly lose the greatest strength of this speaker, the incredibly immersive 3D image, which requires micro-adjustments, even after the slightest component change, or any furniture change in the room.",
+        "published": "2025-05-01T01:05:35Z",
+        "parentId": "UgyJAMkTxvRZ2-oYiit4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgwIIBa3zRkMZsREo0t4AaABAg",
+    "author": "@jasonkilo8167",
+    "text": "I'm having a strange idea. I've built a nice set of planar magnetic drivers. 12 X 48 inches.  What if I built a built a Voight pipe onto to back? So the whole baffle is a planar magnetic?",
+    "published": "2025-04-23T11:20:43Z",
+    "replies": [
+      {
+        "author": "@jasonkilo8167",
+        "text": "@phillipmorris9847 I have a short video on my channel,  early on the build.",
+        "published": "2025-04-23T11:53:35Z",
+        "parentId": "UgwIIBa3zRkMZsREo0t4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "I'd also suggest to try it out. That's never done before, so you are  up to something special. ; ).",
+        "published": "2025-05-01T01:14:15Z",
+        "parentId": "UgwIIBa3zRkMZsREo0t4AaABAg"
+      }
+    ]
+  }
+]

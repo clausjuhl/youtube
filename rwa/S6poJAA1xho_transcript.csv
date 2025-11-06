@@ -1,0 +1,496 @@
+start,duration,text
+0.4,5.439,"Hi, this is Yanosh. This is Real World"
+2.56,7.119,Audio and today I'm going to talk about
+5.839,8.241,uh amplifier modifications. And uh as
+9.679,7.761,"you see here, this is my YouTube studio"
+14.08,6.959,and um and you see here there was this
+17.44,6.8,video that I made. Is the Dino Mark III
+21.039,6.4,monolock worth the consideration? And I
+24.24,5.439,received lots of wonderful
+27.439,5.601,"uh comments for this video. So, I'm"
+29.679,6.56,going to jump into this video and uh
+33.04,7.679,Jack Jack Stanley's answer is really
+36.239,6.881,really fantastic. Uh and uh this is what
+40.719,4.321,"Jack shared with us. Hi Anosh, thank you"
+43.12,4.56,for your excellent video and great
+45.04,6.88,insight. I have restored or modified
+47.68,8.719,"half a dozen of each of the stereo70,"
+51.92,6.959,MK3 and MK4s Dino and would like to
+56.399,4.401,share some of my findings as follows.
+58.879,4.561,The primary impedance of the output
+60.8,5.359,transformers in all three amps is 4.3
+63.44,5.679,kiloohms and they are excellent
+66.159,5.441,performers. All amps are capable of
+69.119,5.921,"superb sound. However, the driver"
+71.6,9.44,circuits using 7199
+75.04,9.04,or 6A and 8 the 7199 is the stereo70 and
+81.04,6.8,the the other is the MK Mark III and the
+84.08,6.64,MarkVs severely limit both the overall
+87.84,6.4,dynamics and B base definition of these
+90.72,9.12,amps. I have used a driver board
+94.24,8.4,utilizing a cascoded 12 AU7 into a 12BH7
+99.84,5.52,phase splitter in my Mark IIIs with
+102.64,6.4,superb results which challenge the best
+105.36,6.48,"sounding amps out there. Yes, sir. The"
+109.04,5.68,KT88 has an authority that can be
+111.84,8.4,"addictive, but the balanced sound and"
+114.72,9.439,mid-range of the ER34 can be so right.
+120.24,6.72,"My favorite sounding ER34 amp, a DIY,"
+124.159,5.44,uses the Mark III output transformers
+126.96,4.4,with triwood connected and selfbiased
+129.599,4.961,ER34s
+131.36,6.72,zero global negative feedback driven by
+134.56,8.319,half of the 12 AU7 at 4 milliamps of
+138.08,8.159,current into a 12bh7 phase inverter.
+142.879,7.281,So nice. About 16 watts per channel and
+146.239,6.961,drives my 86dB speakers. Wow.
+150.16,6.079,The selfbiasing of the ER34
+153.2,5.92,V versus fixed biased I found reveals
+156.239,5.681,just a little more realism such as the
+159.12,4.96,sound of the skins of the drums versus
+161.92,5.12,just the whack.
+164.08,5.36,Uh thank you Jack. This is absolutely
+167.04,5.199,fantastic sharing and I think this is
+169.44,6.56,what the my channel viewers are looking
+172.239,7.521,for when they are looking for my videos
+176.0,6.879,and asking for uh advice.
+179.76,8.08,And uh and and this is such a wonderful
+182.879,8.561,summary and uh for for my other viewers
+187.84,5.119,I can confirm that uh what I have
+191.44,6.079,experienced
+192.959,8.801,are exactly the same as as Jack has
+197.519,7.761,described. So what I'm talking about
+201.76,6.8,let's let's find start with the very uh
+205.28,6.239,last sentence selfbiased versus fixed
+208.56,5.759,biased uh ER34s
+211.519,6.0,and it's not just E34s but other tubes
+214.319,5.92,as well is that when when the tubes are
+217.519,7.28,selfbiased they they have more realism
+220.239,10.56,to them so it feel instruments sounds
+224.799,8.0,"feel more natural and Yeah, I found that"
+230.799,4.481,uh
+232.799,5.52,"okay, let's just look at Jack's"
+235.28,6.56,description that the sound of the skins
+238.319,6.961,on the drums are better. They come
+241.84,7.119,through better when it's selfbiased.
+245.28,7.36,"And when it's uh fixed bias, then you"
+248.959,8.881,hear the whack and the V dominates.
+252.64,7.439,The wax ve is is uh more emphasized
+257.84,5.2,than the skin
+260.079,7.041,and and if you are into enjoying the
+263.04,9.76,whack then you will prefer fixed bias.
+267.12,9.2,If you enjoy the intricacies of a drum.
+272.8,8.0,"So not just like that in initial pulse,"
+276.32,7.12,"initial energy, but but the tone,"
+280.8,4.56,"the texture, the details, the"
+283.44,6.8,threedimensionality
+285.36,8.0,"of of the instrument, then the uh self"
+290.24,7.44,"bias, the cathode bias will get that"
+293.36,8.16,part more. And um that's what I've been
+297.68,6.4,doing. Uh that I've when I get uh like
+301.52,5.84,commercial amplifiers and modify
+304.08,7.04,"commercial amplifiers, my one of my"
+307.36,7.279,first modes is almost always changing
+311.12,8.16,"fixed bias to to selfbias, also called"
+314.639,8.321,as cathode bias. And just for uh the
+319.28,6.8,reason that it takes the sound to a more
+322.96,7.2,natural sound when we have a fixed bias
+326.08,5.6,that I think it artificially
+330.16,4.479,uh
+331.68,5.6,inflates the power. So it it makes you
+334.639,5.921,give the the impression that that you
+337.28,6.72,have more power at your reserve at the
+340.56,6.24,"cost of uh of the nuances, the details,"
+344.0,5.68,the harmonic structure. So it's kind of
+346.8,6.64,like um
+349.68,6.959,almost like uh if you are into sports
+353.44,6.319,and you are working on your body and
+356.639,6.961,then you s suddenly start taking a lot
+359.759,6.56,of steroids and then you are bulking up
+363.6,6.879,and you have disproportionate muscle
+366.319,7.041,gains. But uh because you got to those
+370.479,6.481,bigger muscles without the rigorous
+373.36,6.399,"training, you do not develop the the"
+376.96,5.679,nerve uh the neuronal control the
+379.759,6.481,control over those muscles
+382.639,6.641,and you won't you will have visually big
+386.24,6.32,muscles. You will be able to maybe
+389.28,7.12,deadlift more. But if you want to put
+392.56,8.72,"those muscles to actual work,"
+396.4,7.84,uh it they won't help you because uh uh
+401.28,4.8,you have a few muscles like your bicep
+404.24,5.2,which is just massively
+406.08,5.6,disproportionately bigger than your lats
+409.44,6.08,or or your deltoids or any other
+411.68,6.88,muscles. And because your body doesn't
+415.52,6.72,"form a functional unit anymore, you"
+418.56,8.079,won't be able to put those bicep to
+422.24,7.12,actual real life work such as like if
+426.639,6.4,you work on a construction site or or if
+429.36,7.36,you are let's say um
+433.039,5.761,uh doing some sports or like practicing
+436.72,5.039,martial arts
+438.8,5.76,uh or or doing athletics
+441.759,5.361,um things like that. So that's how I
+444.56,6.8,feel about fixed bias. It's like taking
+447.12,5.919,steroids as an athlete and uh and just
+451.36,4.72,uh
+453.039,6.16,artificially in inflating one or two
+456.08,8.559,muscles at the cost of the balance for
+459.199,7.361,your entire body. So it it becomes um I
+464.639,5.28,feel that it breaks the balance of the
+466.56,7.84,sound. Uh when we look at how the tubes
+469.919,6.881,operate uh when you have a self bias
+474.4,4.88,then it also means that the tube is
+476.8,5.76,controlling itself
+479.28,7.52,and uh and and such conditions when the
+482.56,7.12,tube is uh pushed to extremes
+486.8,5.839,they are avoided when you are using
+489.68,7.28,selfbiasing. So it means that the tube
+492.639,6.641,has self restraint when we are using uh
+496.96,5.84,fixed biasing. there's no self-restraint
+499.28,6.96,on the tube and and I feel that the
+502.8,7.04,operating parameters operating points of
+506.24,7.76,the vacuum tube just fluctuate in such a
+509.84,6.879,wide range that uh that when the tube
+514.0,5.36,has very little output power versus when
+516.719,4.8,the tube has a very high output power
+519.36,7.84,the operating characteristics of the
+521.519,8.641,tube change so much that the human ears
+527.2,6.72,perceive see it as as a as a problematic
+530.16,6.64,distortion as a breaking of the balance
+533.92,4.8,in the tonality. And when we have
+536.8,6.32,selfbiasing with the tube that
+538.72,6.48,selfbiasing ensures that the uh tube
+543.12,5.36,when it operates with very little power
+545.2,7.84,output versus high power output it still
+548.48,6.96,retains um much closer uh
+553.04,4.96,characteristics much closer tonality
+555.44,4.64,with small and large signals. And I
+558.0,5.839,"think that's why, for example, the the"
+560.08,6.319,the skin of the drum can come through
+563.839,6.961,because even though there's that big
+566.399,6.88,"dynamic uh push of of the drum beat, but"
+570.8,4.32,the the skin sound is actually the
+573.279,6.401,"overtones, the higher frequency"
+575.12,7.04,harmonics which are still coming through
+579.68,6.32,despite that that really high energy
+582.16,6.88,initial uh fundamental.
+586.0,5.76,And and when we have fixed bias then
+589.04,5.76,then the then that initial very high
+591.76,6.32,energy of the fun fundamental frequency
+594.8,7.28,is wreaking havoc about the with the
+598.08,7.52,overtones and that's why uh the skin is
+602.08,6.24,not audible as much with the drums or if
+605.6,7.679,you are listening to a violin it instead
+608.32,8.88,of hearing the fullbodied instrument you
+613.279,7.921,are here with with the cathode bias with
+617.2,7.68,fixed bias you are hearing a a a
+621.2,5.6,screeching uh skinned cat.
+624.88,4.399,Um
+626.8,7.76,yeah so so I think I think that's about
+629.279,7.841,it and also very very important is that
+634.56,6.56,these amplifiers the stereo 70 the mark
+637.12,8.959,III MarkV all of them were built in an
+641.12,8.56,era when the line voltage was 115 volts.
+646.079,5.921,Now we have nominal 120 here in the
+649.68,4.719,United States. uh and these are
+652.0,5.2,amplifiers were also built in the United
+654.399,6.481,States when we had 115 volts line
+657.2,7.28,source. Now it's essentially you need to
+660.88,6.639,design for 125 volts because that's what
+664.48,8.72,I observe and usually people observe
+667.519,9.76,between 120 and 125 volts as the um
+673.2,6.48,voltage coming out from the outlets.
+677.279,5.041,There are of course some areas where it
+679.68,5.76,can drop lower. Sometimes it can drop
+682.32,7.28,significantly lower.
+685.44,10.399,Actually uh my mentors to hono in his
+689.6,8.4,shop uh which was u in Honolulu.
+695.839,6.081,Those of you who remember the Algaroba
+698.0,6.959,street there the voltage often dropped
+701.92,7.359,below 100 volts. Okay. He routinely
+704.959,9.041,measured 95 to 98 volts. So he had to
+709.279,9.521,put in a ginormous autoformer to step up
+714.0,7.92,the voltage uh to 120 volts.
+718.8,5.84,"So depending on where you live, if if"
+721.92,6.0,the electrical network is massively
+724.64,6.96,"overloaded, it can drop even today uh"
+727.92,6.24,below 100 volts. But normally for most
+731.6,5.52,parts hopefully in the United States
+734.16,6.64,most residential areas
+737.12,9.68,uh your wall out output will be around
+740.8,9.2,100 and 12 to 125 volts. So it means
+746.8,6.64,"that the stereo70 and and Mark III,"
+750.0,7.279,MarkV leak and every anything and
+753.44,8.16,everything that was designed uh before
+757.279,9.761,year 2000 before 1980 that was like
+761.6,8.88,60s7s for the 115 volts. they are going
+767.04,7.919,to see much higher voltages
+770.48,8.64,uh than uh should be uh healthy for the
+774.959,7.761,tubes and for the transformers. So one
+779.12,7.04,way to to kind of help all of these
+782.72,5.44,amplifiers is to change the fixed bias
+786.16,5.2,to selfbias
+788.16,6.799,because that selfbiasing will eat up a
+791.36,7.919,couple dozen voltages. I mean couple
+794.959,8.0,dozen volts from the voltage and uh
+799.279,8.161,which is kind of similar to the amount
+802.959,6.801,of volts that that are now in excess
+807.44,5.68,compared to the original operating
+809.76,6.56,parameters of the tube. So basically if
+813.12,5.76,we when we are using cathode bias for
+816.32,5.8,these amplifiers that were designed in
+818.88,3.24,the 50s60s7s
+822.24,5.52,we are operating the tubes
+825.6,4.72,in uh
+827.76,6.079,in in in circumstances and conditions
+830.32,6.16,they were originally designed for. So
+833.839,5.041,that's like a second added bonus and
+836.48,4.4,"benefit. And if you don't do that, you"
+838.88,4.16,keep the fixed bias and you don't drop
+840.88,5.68,"the current at which they are running,"
+843.04,6.56,then these amps will keep on burning up
+846.56,5.44,the tubes because their tubes will age
+849.6,5.2,much faster because they are being
+852.0,5.6,pushed way beyond their plate
+854.8,6.08,dissipation that they were originally
+857.6,5.28,designed for. So I think that's one
+860.88,7.6,critical point everyone should know
+862.88,10.399,about. And then uh Jack shared about uh
+868.48,10.159,uh his favorite EL34 amp uh that he
+873.279,9.041,diyed from a Mark 3 uh Dinoco that
+878.639,8.32,normally uses the KT88/6550
+882.32,9.84,tubes and he changed them for ER34
+886.959,9.44,and uh and he triode connected them
+892.16,6.16,selfbiased and no global negative
+896.399,6.721,feedback. That's another thing that I
+898.32,9.36,myself do uh is that if if I take out
+903.12,7.36,"the global negative feedback, it just"
+907.68,6.56,increases the naturalness of the sound
+910.48,7.44,of the amplifier by by by really really
+914.24,6.88,big margin. And if you triode connect
+917.92,5.84,the tube then the output impedance of
+921.12,6.64,the tube becomes much lower than in
+923.76,7.84,ultralinear or penode mode. And and for
+927.76,7.68,a nice uh good amplifier friendly
+931.6,6.0,"loudspeaker, you will not need uh"
+935.44,3.92,"negative feedback, global negative"
+937.6,5.2,feedback. I would say in that case
+939.36,6.4,global negative feedback will harm you
+942.8,5.44,more than benefit you.
+945.76,4.72,I would say this global negative
+948.24,4.56,negative feedback for these amplifiers
+950.48,6.32,is beneficial when you're using really
+952.8,9.52,tiny compact bookshelf speakers. But
+956.8,10.0,even then I made um one several of my
+962.32,7.84,amplifiers like adjustable between uh
+966.8,7.12,like how much global feedback you apply
+970.16,6.72,from zero to quite a lot and uh and
+973.92,6.4,sometimes even with with with a compact
+976.88,7.12,bookshelf speakers I don't hear any
+980.32,6.72,benefit whatsoever for applying uh
+984.0,5.68,global feedback. back base control
+987.04,5.12,"doesn't get any better. Of course, if"
+989.68,5.36,you have loudspeakers which have like
+992.16,4.799,tremendous impedance dips in them and
+995.04,5.039,"they are really problematic to drive,"
+996.959,5.44,"yes, you might want to keep uh with the"
+1000.079,7.041,"global feedback. But other than that,"
+1002.399,8.481,taking it out can and will uh result in
+1007.12,6.24,a really significant improvement
+1010.88,7.36,for the naturalness of the sound. like
+1013.36,7.279,"how how natural, how um it it's kind of"
+1018.24,4.64,like going from a PA system to an
+1020.639,6.481,unplugged concert. That that's kind of
+1022.88,7.919,like where uh no global feedback is
+1027.12,7.199,taking your your sound to. And and what
+1030.799,9.921,he did is he changed the the drivers to
+1034.319,9.6,a 12 AU7 and 12BA7 phase phase inverter
+1040.72,5.28,"phase splitter. So, and I think that is"
+1043.919,6.321,something really really excellent that I
+1046.0,7.84,noticed myself. 12 AU7 and 12 BH7. It's
+1050.24,6.88,it's a fantastic pair and and results in
+1053.84,6.4,very natural sound and it's absolutely
+1057.12,6.24,fantastic to drive E34
+1060.24,5.84,with with this combination of uh of
+1063.36,5.439,driver and face splitter.
+1066.08,5.28,And actually uh Mike Sanders at
+1068.799,4.721,"Quicksilver, he uses this combination"
+1071.36,5.36,quite frequently.
+1073.52,6.56,And um and I think
+1076.72,6.56,"uh even if you use different tubes, even"
+1080.08,7.12,"with the KT88, this is a really"
+1083.28,7.04,fantastic uh combination to drive KT88
+1087.2,6.16,as well. and and when driven by this
+1090.32,7.68,"combo, even a KT88 has a lot better"
+1093.36,7.679,mid-range than than uh driven by other
+1098.0,5.2,tube combinations.
+1101.039,5.441,Uh so I think this is really beautiful.
+1103.2,6.32,"Also, if you are thinking about the 807"
+1106.48,6.64,"807 tube or KT66,"
+1109.52,8.48,this is an astonishingly superb driver
+1113.12,8.559,combo to drive an 807 or KT66.
+1118.0,5.6,And uh yes and it gives about 16 watts
+1121.679,5.041,per channel
+1123.6,8.959,uh when when you operate a pair of uh
+1126.72,9.76,ER34 pushpulls in in um in um triode
+1132.559,6.48,connected mode and operates drives 86dB
+1136.48,7.12,"speaker as well. Yeah, I would say even"
+1139.039,8.721,86dB it will be really nicely driven by
+1143.6,7.92,by such an amplifier.
+1147.76,6.64,Uh what else? Um he also mentioned uh
+1151.52,8.0,here that the about the original driver
+1154.4,7.6,tubes the 7199 and 6 and8 they severely
+1159.52,5.36,limit both overall dynamics and base
+1162.0,5.2,definition of these amps. Yes. and and
+1164.88,6.64,when you change it to the 12 EU7 and
+1167.2,6.96,"BH7, these are a lot more capable, a lot"
+1171.52,6.72,more powerful tubes and they will
+1174.16,6.8,significantly improve uh the dynamics
+1178.24,6.08,and base response. You you will feel as
+1180.96,4.88,if you your power reserves have gone up
+1184.32,4.08,tremendously
+1185.84,5.44,"and and the benefit for power handling,"
+1188.4,7.36,power output by changing your driver
+1191.28,7.36,tube will be a lot more significant
+1195.76,6.24,than keeping the same driver tubes and
+1198.64,6.159,changing your output tubes from ER34 to
+1202.0,6.0,KT88 or KT120
+1204.799,6.161,or even bigger tubes or or paralleling
+1208.0,6.799,your power tubes. So if if you have an
+1210.96,6.64,amp like a stereo 70 or mark II MarkV
+1214.799,5.921,"and you want more power, your answer is"
+1217.6,6.88,"not the power tube, your answer is"
+1220.72,7.04,beefing up the driver section.
+1224.48,6.559,And now I also will share to you uh that
+1227.76,6.159,sometimes you might not want do uh that
+1231.039,5.601,to increase dynamics and bass response
+1233.919,6.88,and and when you don't want to do that
+1236.64,7.039,is if you are watching a lot of uh TV
+1240.799,5.521,shows and films with your audio system
+1243.679,7.12,and yes I know this is totally from the
+1246.32,8.56,left field but uh for example I myself I
+1250.799,8.721,watch a lot of uh films
+1254.88,7.36,with uh with my my audio. So I don't use
+1259.52,6.24,like the TV speakers. I have my
+1262.24,6.0,projector uh hooked up to to my my
+1265.76,5.76,"stereo system, my big system and I"
+1268.24,5.919,listening from there. uh and and one of
+1271.52,6.48,my current complaints or the biggest
+1274.159,7.681,complaint about it is that today's uh
+1278.0,7.76,like the majority of TV shows have
+1281.84,7.92,these asinine effects everything is boom
+1285.76,5.84,it has to explode and it has to fly and
+1289.76,4.08,yeah and the first time you hear it in
+1291.6,5.76,your life it's wow it's amazing it's
+1293.84,7.36,fantastic it's exhilarating but
+1297.36,6.48,everything even like kids TV shows like
+1301.2,5.12,sound like the Titanic exploding in your
+1303.84,5.12,eardrum. Like kind of like your your
+1306.32,6.08,head hitting an iceberg like 15 times
+1308.96,6.16,every minute is just freaking insane and
+1312.4,5.68,"and just makes me just want to just, you"
+1315.12,6.96,"know, turn off the sound and just watch,"
+1318.08,7.68,"you know, silent films. And uh and when"
+1322.08,7.599,you have uh this limitation to the
+1325.76,6.56,"dynamics and base definition, it it"
+1329.679,5.921,actually renders these unwatchable
+1332.32,6.08,garbage that we have as TV shows to a
+1335.6,5.36,"very nice, very pleasant experience that"
+1338.4,5.2,finally you and your pets are not
+1340.96,5.28,getting a freaking heart attack. Someone
+1343.6,6.24,"like closes the door on on the TV, you"
+1346.24,6.96,"know, on the show. So I think uh this is"
+1349.84,5.68,really uh helpful hopefully and one
+1353.2,5.12,thing that uh Jack has shared with us
+1355.52,6.0,and that's important is that the uh
+1358.32,5.68,primary impedance of all these uh output
+1361.52,4.96,transformers is the same. And if you
+1364.0,5.6,want to beef up your stereo 70
+1366.48,8.0,"significantly, then this is the response"
+1369.6,8.559,to to basically get Mark III uh Dino
+1374.48,6.88,Mark III because it has kind of the same
+1378.159,7.361,output transformer but a much higher
+1381.36,6.24,voltage. So it means that uh it takes a
+1385.52,5.84,lot more power before going into
+1387.6,6.24,saturation. So it means that uh if if
+1391.36,5.36,you are running with your stereo 70 into
+1393.84,8.8,an issue that you need more power. First
+1396.72,8.959,of all uh change it uh to um
+1402.64,6.48,change the driver to 12 AU7 and phase
+1405.679,7.841,splitter 12 BH7. That will remove the
+1409.12,7.52,limitation in in the driver circuit.
+1413.52,5.039,And also change it to change the tube to
+1416.64,3.84,fix bias.
+1418.559,4.24,which will make the sound a lot more
+1420.48,5.28,natural. And when you have these really
+1422.799,5.521,"high dynamic peaks, it will still keep"
+1425.76,5.44,"its character. It won't fall apart,"
+1428.32,6.719,won't become a raging maniac like fixed
+1431.2,8.0,bias tubes uh do when pushed hard. It it
+1435.039,6.0,it it rem retains composure even under
+1439.2,3.76,pressure.
+1441.039,4.321,and then
+1442.96,6.16,uh add the bigger transformer of the
+1445.36,6.72,Mark III to give to remove the
+1449.12,5.76,transformer saturation. And that's just
+1452.08,6.64,an absolute as they say game changer
+1454.88,6.88,when there's no or diminished uh output
+1458.72,7.68,transformer saturation and that's what
+1461.76,6.88,uh will uh make the sound. So a lot of
+1466.4,3.759,people who have uh solid state
+1468.64,3.84,amplifiers
+1470.159,6.64,they uh
+1472.48,7.6,for them this this will be the move that
+1476.799,6.321,makes your tube amplifier sound to them
+1480.08,7.44,like a transistor amplifier
+1483.12,6.559,is that removing the uh that compression
+1487.52,5.84,that magnetic compression that the
+1489.679,5.841,output transformer adds uh to the high
+1493.36,5.439,energy outputs.
+1495.52,5.44,And uh and also if you have fatigue in
+1498.799,5.521,"your system, having a bigger output"
+1500.96,6.24,transformer just decreases the amount of
+1504.32,4.8,fatigue tremendously.
+1507.2,4.959,"Plus, you also have the benefit here"
+1509.12,7.12,"that with the Mark III, you have a much"
+1512.159,6.88,bigger uh power transformer and it is
+1516.24,5.36,per channel because it's a monolock. So
+1519.039,5.921,it just basically
+1521.6,8.959,uh removes all a lot of limitations from
+1524.96,8.8,uh having a lot of uh natural power.
+1530.559,5.761,And also because the the the primary
+1533.76,6.399,"impedance is the same, you can freely"
+1536.32,7.12,change the the the KT88
+1540.159,7.681,to an ER34.
+1543.44,7.44,And uh and as I said also just change it
+1547.84,6.719,and and and then you can pretty much you
+1550.88,6.0,keep it close to a Mark III if you want.
+1554.559,4.961,If you want to change just that part on
+1556.88,4.72,a Mark III to change from the power
+1559.52,5.84,tubes it can be done. There's a lot of
+1561.6,5.76,amplifiers uh like some quick silvers
+1565.36,4.72,where you you can change like
+1567.36,5.12,interchangeable ER34
+1570.08,5.36,uh KT88
+1572.48,6.319,uh and you you can you can change them
+1575.44,7.28,and and and whichever just operate
+1578.799,7.36,whatever you want. Um
+1582.72,6.4,and and not in any amplifier just some
+1586.159,6.961,amplifier that are designed like that.
+1589.12,6.4,And of course um just make sure that
+1593.12,5.28,they are biased properly.
+1595.52,6.08,And that's a lot longer project and
+1598.4,6.08,thing to talk about which I
+1601.6,5.52,would be for another day. I think right
+1604.48,5.28,now I kind of went around this uh
+1607.12,5.36,comment and thank you Jack. I most
+1609.76,6.32,appreciate this wonderful comment and
+1612.48,7.28,and I can second everything you shared
+1616.08,6.16,and and I hope um the two of us together
+1619.76,6.96,have provided now a lot of inspiration
+1622.24,6.96,for uh for modifications of uh and usage
+1626.72,5.439,of these amplifiers.
+1629.2,5.959,Uh thank you. Have an awesome day.
+1632.159,3.0,Bye-bye.

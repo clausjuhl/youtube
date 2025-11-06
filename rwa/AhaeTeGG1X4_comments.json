@@ -1,0 +1,187 @@
+[
+  {
+    "id": "Ugx74E4M4u5QI_HJTUF4AaABAg",
+    "author": "@rtacconi",
+    "text": "It would be interesting to see a review of a SET with 807s",
+    "published": "2025-02-20T22:22:31Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Will do it!",
+        "published": "2025-04-01T04:15:31Z",
+        "parentId": "Ugx74E4M4u5QI_HJTUF4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgwdxW925lNEueOzHmp4AaABAg",
+    "author": "@frankgeeraerts6243",
+    "text": "One of my speakers is a Heathkit using the KEF drivers B139/B110/old version of the T27 with some horn loading , the chokes are wire wound ( no ferrous core / Andy would like that haha ) \nClosed box with enough volume , bass is fast and roll off is extended.....\n\nIndeed , high precision resistors do sound bad .........they use chromium and other finer coat metals ...the problem is that people confuse precisqion with sound quality and they use them intheir amplifiers, phono stages and resistor volume potmeters , the worst choice of their use , those places were they do the MOST harm...",
+    "published": "2025-02-18T08:46:38Z",
+    "replies": []
+  },
+  {
+    "id": "UgwyZcIKyDqidaeklZd4AaABAg",
+    "author": "@frankgeeraerts6243",
+    "text": "HI Janos............just for the history of the Williamson amplier , witch was and is still some kind of a benchmark up to today .....\nWilliamson gave his NAMe to an amplifier design vreated by someone else  ..The MILLER amplifier ...........he copied the circuit using the tubes of the CEC company exclusively !\n\nThe idea of a dicrect coupled input stage eliminated the coupling  Capacitor an by doing so benefitted the fase angles in the amplifier ..........Class A PP output , great tube quality and OPT did the rest.....so the NFB did less harm to the musical results...\nDirect couipling of gthe input stage besides the musical benefits has also it's culprits.....the tubes have to be within their specifications and more ....\nA little help to protect the second triode to go into grid current at start up may be realized by installing a diode between the grid an it's catode , this way the control grid can not swing into a positive bias voltage especialy during warm up ........this costs no more than the price of a diode and protects your investment in quality tubes .. this metrhod was also usecd to protect very high voltage / high power triode amplifiers shifthing into class A2 mode in the past ( output tubes ) , they even used rectifiers instead and before the silicium diodes became popular .\n\nMany variants were made based on the Williamson /Miller circuit ............original the KT66 in triode mode was used .............possible and often build with the 5881 tubes, 6L6 tubes , 6BG6 GA tubes etc ...........the KT66  GEC excelled in triode mode , better than the KT88 ....EL34 and EL84 also sound great in triode mode ..........some used the 2A3 .\nOne can experiment with the amount of NFB...............thanks to the circuit design and the direct coupling the amplifiezr is very stable , every DIY has to build his own Williamson one day....and enjoy the joy listening to his own creation .\nThis amplifier responds also very well to the nature of the choosen components , the layout and the quality of the OPT.\nAvoid the use of high  precision resistors as they do NOT sound GOOD and there are reasons for it ..............\nA/B may drift and be a bit noisier but they sound very musical.......one can bake them in an oven for six hours at +/- 70 °C  to get rid of moisture and seal them afterwards with a drop of nail polish or superglue..\nThere are other very good sounding resistors at a  price ..some are VERY expensive .\nFor info ...........the carbon compound  A/B resistors are NON inductive ..........one of the secrets of their musicality !\n\n\nHave a nice day all of you.",
+    "published": "2025-02-16T20:59:27Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Thank you Frank, it's so sad that credit often does not go to where credit is due... Indeed, I love the KT66 in triode mode. Found that the smoky glass Osram has the best midrange. I totally forgot about the resistor baking trick! :) Yes, the precision matched metal film resistors are often the worst sounding. Metal films sound lifeless and artificial and mechanical compared to carbon resistors. I usually buy a bigger batch of the lower tolerance CC/CF resistors, and measure them each, and sort them for resistance. Even though it says 5% tolerance, in most cases the consecutively made ones are very close to each other, often closer than 1% although that 1% might be off by 4% of the nominal value. Not much of a bother if I'm using the pair in a stereo configuration - in most cases I just need them to be matched, and no need for 96R or 98R exactly...",
+        "published": "2025-02-17T19:25:54Z",
+        "parentId": "UgwyZcIKyDqidaeklZd4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgwZMK0_-QTyciARnox4AaABAg",
+    "author": "@jman8368",
+    "text": "I wonder how accurately they were able to voice those amplifiers back then when they had crappy speakers to test them on.",
+    "published": "2025-02-16T19:15:15Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "While the generic consumer speakers of the age were absolute crap, they also had superb speakers as well, such as the Soundcarftsman Lancer - Alnico concentric driver with passive radiator, which was possibly used with these Heaths. There were also lots of Altec speakers, which surpass most of todays commercial speakers by a wide margin for musicality and dynamic resolution, and often for textural resolution as well.",
+        "published": "2025-02-17T19:18:03Z",
+        "parentId": "UgwZMK0_-QTyciARnox4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxdBE-UIEkzusMCCcp4AaABAg",
+    "author": "@MarkM-pc8nx",
+    "text": "I’m the beginner who should not have watched the last video [I did not – I promise – honestly Janos]. This channel is, to me, a beacon in a very murky sea. The presenters bias matches mine? absolutely I accept that possibility. But it all seems to match what I’ve heard / felt.\n\nIs there one pinnacle of sound replay? Maybe, maybe not. Maybe we all start at the centre of a circle and move to our ultimate end point at the circumference, all in slightly different positions on the curve, some totally opposed at either side of the circle (forgive me - my humble beginner theory). \n\nBut what of the journey, genre, age and even mood. I’m certainly not linear, my hearing is defo not linear so the possibilities of the ultimate point are crazy and seem very dynamic.\n\nThe actual performance and the recorded replay are different, I don’t think any human would dispute this. So how do we measure the difference – It’s impossible if we bring both into our measuring tools we have tainted them, the ONLY measure is the subjective.\n\nSo the question, for me, is who is the ultimate subjective judge? It must be the master musician (in my view). They have heard their chosen musical instrument, potentially, more than they have heard the human voice. Maybe, in the case of the classical four stringed instruments, they have heard the tone of a single string more than they have heard the human voice in all their life time? Possible, but I will admit, less likely.\n\nOn the, and they are rare, rare occasion I have come across a master musician who is also an audiophile – their preference seems to align with this channel. Maybe there is one pinnacle. Why did the whole (almost) human race decide on the violin, piano, guitar... etc... to my humble knowledge, similar commonality in world music, some mad tuning but still ball park.\n\nAll - please forgive my beginner views / theories. \n\nMore important questions for Janos... How is Sylvester? How did that wooden head shell perform? What was that ultimate lens you spoke of owning one day (other channel)?",
+    "published": "2025-02-15T21:30:36Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Hello Mark, thank you for inquiring about Sylvester. He has recovered well, and lives happily with us. Sadly, his injured leg healed with a slight limp. He never jumps, nor climbs, just sticks to flat surfaces. He has fattened up with a nice full belly, he's in the kitchen right now finishing up his breakfast. We were thinking initially that we will release him back to the wild, but that's not the case at all, he clearly wants to stay with us. As he is quite old, he often has spells of very deep sleep. Probably that's why the dog could catch him. Now he wants quiet adventures, with no big surprises. \nYour views are right on. The best advice for stereo was always the one I got from musicians. Luckily, we had musicians and master musicians in our audio circles, and they had a big effect on all our systems. One such effect was, curiously, that all of my audio friends have tube amps....",
+        "published": "2025-02-17T19:34:44Z",
+        "parentId": "UgxdBE-UIEkzusMCCcp4AaABAg"
+      },
+      {
+        "author": "@MarkM-pc8nx",
+        "text": "@realworldaudio I’m delighted, please let him know he has well wishers as far away as Ireland.",
+        "published": "2025-02-17T21:02:39Z",
+        "parentId": "UgxdBE-UIEkzusMCCcp4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@MarkM-pc8nx Thank you, he will be delighted! :)",
+        "published": "2025-02-20T02:22:56Z",
+        "parentId": "UgxdBE-UIEkzusMCCcp4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxP-JRT-83mdC0q0RZ4AaABAg",
+    "author": "@toeknee8481",
+    "text": "thanks Janos is timely video for me as i have been planning  to build an amp as  a daily work horse  that used widely available tubes and be around 6-8 watts.    Reviewing schematics using the 6sn7 they all have had feedback this is the first one i have seen without . Was considering using it as an OTL but sort of going off that idea , do you think this may go well with the amorphous cores? .",
+    "published": "2025-02-15T03:27:18Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "For an OTL I would rather recommend the 6080 or a similar tube, as the 807 is way too high plate resistance to be a good OTL. For on OTL you want to have the output impedance of the amp as low as possible, closer to the impedance of the speakers. \nI am still not fully happy with the AM cores for the 807 / KT66. Yes, very dynamic, detailed, but so much o the musicality lost compared to the Edcor and even to the small Hammond. I definitively recommend stay with Hammond/Edcor/Hashimoto/Tango, and do not go for anything else.",
+        "published": "2025-02-17T19:39:37Z",
+        "parentId": "UgxP-JRT-83mdC0q0RZ4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxkCUr8EjeeWtwxoiN4AaABAg",
+    "author": "@davidpaabor1382",
+    "text": "Hello János. Would you consider to come on to the OCD-HIFI guy  Mikeys Live Stream? Tony Minasian gave you a shoutout on his livestream one time and i would love to see you there you should become a HIFI-TRIBER become one of us Hehe Mikey is a really openmidend easy dude to talk to guy IME",
+    "published": "2025-02-14T20:23:50Z",
+    "replies": []
+  },
+  {
+    "id": "UgykrtNTPscs4N40oO54AaABAg",
+    "author": "@kubockferre5532",
+    "text": "hi ,janos  i got a power transformers army 410 -0 -410  volts 250 ma  at home , which could be the best for the 6l6 , it would be a stereo chassis ,so 325volts youre right its too low this is  fit better for a 6bq5.  410 volts could be a good solution , .  i have altec  604-8g speaker 100db/1w  ,so i saw the power  supply its rated at 375volts with a5v4g rectifier which has 26 volts ,voltage drop ,so i got 5ar4 at home but i can adjust the voltage  with a choke and resistor,In a normal time im supposed to have 17 watts power output in class a operation  if i look on the specs  in ultralinar mode and  about 8 watts in triode mode ,thanks, yvan",
+    "published": "2025-02-14T15:00:24Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Yes, the 410-0-410 iron will be perfect!!! Actually, with these tubes you can go significantly higher than 375V for best result. Even 500V. The higher the better. I'm using 5R4GY for rectifier (actually, you can tube roll them - I just about every case I found the original Mullard 5AR4 and any brand 5R4GY the best ones). I think mine was running at 475V.....",
+        "published": "2025-02-17T19:43:10Z",
+        "parentId": "UgykrtNTPscs4N40oO54AaABAg"
+      },
+      {
+        "author": "@kubockferre5532",
+        "text": "hi, janos  i discover the wa-1 shematic its a push-pull with 807  in triode connection im gonna do this amp .Can you tell me if  its a class A  !  I could put 500 volts  on the plate of 807  this tube can take  600 volts but  in the specs for  triode connection  suggest 500 volts   ,if i put  500 volts on the plate ,i will not have  the same voltage on the plate of 6sn7 ,do you think i will have to change the value of resistors  33 k and 22k  of the power supply ,do you know  the plate voltage for plate of the 2    6sn7   its not indicated  ,For the bias  807   the specs suggest  50 ma  and 280 ohms cathode resistor for 500 volts plate , thanks  yvan\n@realworldaudio",
+        "published": "2025-02-17T23:55:11Z",
+        "parentId": "UgykrtNTPscs4N40oO54AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@kubockferre5532 Hello Yvan, video coming in a few hours with the details for the high voltage mod: https://youtu.be/zfA0tzfN-9M",
+        "published": "2025-02-20T09:29:36Z",
+        "parentId": "UgykrtNTPscs4N40oO54AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgzqmX7LO-sM_ufPy1B4AaABAg",
+    "author": "@RomyTheCat",
+    "text": "Please do not take it as criticism, but I feel that these types of observations, although they are completely valid from the perspective of your autobiography, however, they are kind of pointless from a perspective of audio epistemology.  There are many ways to skin a cat, but in reality, under the hood of all our suffering for  “musical” amplification, there is a very general underlying principle that has to do with human relationships and understanding of playback sound. If you have heard many amplifiers and if you have experience building multiple them where you were able successfully to navigate from just one amplifier to its more “musical” version, then you should be able to squeeze out of your experience a common denominator of successes and failures. The “musical” amplification is not a philological term with abstract definitions and acts as a demagogue excuse do not investigate this deeper.  A “musical” amplification is a very specific definition that has its own properties, events and methods. My recommendation would be instead of thinking about rectification types and tube selections, to begin to think about the compliance of a given topology or implementation with some underlying principle of musicality expressed by amplification. We cannot build solid-state devices with predictable parameters without an understanding of the underlying principle of quantum mechanics. The same is true with amplification. You do not like this or that amplifier because it's good or bad itself but because it more or less complies with the underlying principle which makes the amplifier musical. Race 7 kilometers up in the air and try to observe your relationship with musicality amplification from a much more general perspective. Your preference for input choke or input capacitors is not essential from an electrical perspective, even though it has a justification for current stabilization, but it is important only from the perspective of how much it benefits and serves the concept of musicality. So far, in your explanations, I did not see any of your attempts to cross this bridge.",
+    "published": "2025-02-14T12:08:58Z",
+    "replies": [
+      {
+        "author": "@AitchAitch999",
+        "text": "I would suggest what sounds musical (in amplification terms) may differ from person to another (and from one musical type to another), perhaps even on the mood of the listener.  For example, I prefer a SET amplification and single full range driver speakers when listening to acoustic music, small jazz and classical ensembles, folk and other similar “bass light music” but when listening to rock, (which is rare)I switch to push pull amplification and a three way speaker system and for large orchestral I prefer a quality transistor based amp with close to zero distortion.",
+        "published": "2025-02-14T16:49:54Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      },
+      {
+        "author": "@RomyTheCat",
+        "text": "@AitchAitch999  This is exactly my point, you are as \"incorrect\" as the author of the initial video. You are not trying to define musicality but you trying to mop your listening preference to a given topology and judge sound in terms of \"absolute sounds\". This is a bredge to nowhere. There is nothing in explanation of musicality which can be aligned with personal preference. I can give you a tip and feel free to work on this for a few years. The evidence of musicality actually do exist in the realm of \"absolute sounds\" but not in the realm of what you acustomed to understand as absolute sounds. Would it'd be SET, PP, single driver or multiple drivers is completely irrelevant.",
+        "published": "2025-02-14T20:43:31Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      },
+      {
+        "author": "@AitchAitch999",
+        "text": "@RomyTheCat I agree with you (maybe not 100%, but that may be my lacking sufficient understanding of your point).  I wasn’t trying to define musicality at all, rather I meant it wasn’t definable…and what sounds musical to me depends on many factors, not always the same factors either but emotional response, the company I have listening with me, the type of music I’m listening to.  Yes, I’m mapping that to my various systems (not just the amplification specifically as in SET, PP etc but the whole caboodle from source to brain).  If musicality is definable, then I assume it’ll be in terms that (1) we can agree absolutely and (2) be agnostic of the technology used.  My own preferences are irrelevant to anyone else, but just so I can make musicality even less precise for me, it includes the joy of building my own equipment - probably the only parts I haven’t built at some point or other is the cartridge/stylus for vinyl playback and my CD transport!",
+        "published": "2025-02-15T14:25:35Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      },
+      {
+        "author": "@raoulselten9480",
+        "text": "@romythecatsaudio hmm i appreciate the effort to dig deeper, to go further, and to systemise underlying concepts into a framework that everyone can build their own understandings upon. if you would let me, i would like to propose a counterpoint. here we go; how i see it, i would argue that you kind of miss the point; or at least, what i have decided for me is the point of diy-fi and audiophilia. i have fallen down the rabbit hole of trying to demystify all theory, not just physics, but also psychoacoustics, emotions, the interplay between the emotional frequencies of the beholder the audio and the company, musicality. and i feel i have gotten deeper, but not where i expected to end up. i have found, to get closer to musicality, i ought to get closer to (archetypal) feminine energy. my \"male\" systemising brain has gotten me far, but in my experience, to get to the core of musicality, or rather i perhaps the core of any issue that involves a subjective or emotional component, one can only get there by tuning into emotion. which is our only instrument as of yet that we can use to reach beyond observable matter.\n\neveryone balances this hobby (or profession) differently, of course. i would argue, in order to get deeper into the systems: let go of perfectionism, enjoy the community output for what it is and who they are, and *feel into it*. the conclusion that you come to, is hard to convey to others and requires the right (relatable) metaphors and stories. to conclude, janos feels into his own paradigm of truths, and does his best to convey his findings through metaphors and stories. why would janos have to take on a bird's eye perspective on musical matters in his videos, if he feels he is already at the end-point of where his emotional journey has led him? why not communicate just that, like he does?\nso for me, my own experience so far colours your point kind of moot.\ndoes this make any sense? :)\n\nsorry @realworldaudio i still don't know how to spell your name properly 😅",
+        "published": "2025-02-19T08:20:10Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      },
+      {
+        "author": "@RomyTheCat",
+        "text": "@ Thanks, I do understand where you are coming from. I do not completely subscribe to your male/female partition, but I can only view things from my perspective: I am a Cancer, and we are the “mother of all signs,” and I know that there is a tone of emotional (female) behavior in me. In terms of a more inclusive communication style. It is a valid criticism. But it is what it is. Janos indeed loves, respects and cares more about the well-being of audio people than I do. Good for him, but I have a different feeling.",
+        "published": "2025-02-19T15:01:36Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      },
+      {
+        "author": "@jimmiedean8035",
+        "text": "@RomyTheCat  I liked the ( Sound quality and \" Electricity \". ) Video.\nI use transformer ( Victron ) and non transformer pure sine wave inverters. With short cords with Zip shield  🛡. \nFor decades now.\nThe wires in the walls of the house alone. Are cosmic energy arrays. As measured with no power lines connected. 👍",
+        "published": "2025-02-19T19:10:36Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "Hello Romy, here's my follow up to your suggestions: https://youtu.be/xEscTXgWWiQ?si=H4HPqqCLyGkP-Av5  Cheers, Janos",
+        "published": "2025-02-19T23:34:02Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@raoulselten9480 Hi Raoul, you have spelled my name properly! ;). I also found that the rational thought process takes me only so far, the intuitive steps / decisions result in the major jumps in experience. And yes, strongly support the idea to let go of the idea of perfection. I have experienced that embracing playfulness and intuition takes me always beyond the scope of what I thought was attainable, and simply striving for perfection or a set benchmark leads to frustration and futility.",
+        "published": "2025-02-19T23:39:51Z",
+        "parentId": "UgzqmX7LO-sM_ufPy1B4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgyXfFE4j3fIVksgzW54AaABAg",
+    "author": "@TitofBee",
+    "text": "❤❤❤❤",
+    "published": "2025-02-14T11:18:56Z",
+    "replies": []
+  }
+]

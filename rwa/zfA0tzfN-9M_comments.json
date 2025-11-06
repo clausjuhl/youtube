@@ -1,0 +1,79 @@
+[
+  {
+    "id": "UgzTFV66wbpK32omEo54AaABAg",
+    "author": "@kubockferre5532",
+    "text": "hi,janos is this amp class A or AB ,thanks",
+    "published": "2025-03-05T04:48:37Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "It's AB;",
+        "published": "2025-03-05T06:36:03Z",
+        "parentId": "UgzTFV66wbpK32omEo54AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgzUXHJyT31cz0-eDTB4AaABAg",
+    "author": "@kubockferre5532",
+    "text": "hi janos,id like to have a little clarification about cathode resistors  of the 807 ,can i send to you a shematic  to see if i understand well, is it the 100 ohms is link to the 1.2 k on the shematic,i dont know why keep the 100 ohms with the 1.2k .thanks yvan",
+    "published": "2025-02-26T04:43:12Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "You can keep the 100R, or ditch it altogether. In my schema suggestion on the last page I have ditched it for the 1.2k for each 807 cathode. In all my 807 amps I have experienced that with these output transformers the ability to fine tune the bias makes absolutely no audible difference at all.",
+        "published": "2025-03-05T06:37:32Z",
+        "parentId": "UgzUXHJyT31cz0-eDTB4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgwZ_mtrHVqjF-4MjAx4AaABAg",
+    "author": "@rickg8015",
+    "text": "Thanks for this, Janos.. We need more videos like this, circuit analysis + suggested mods..",
+    "published": "2025-02-22T11:20:40Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Thank you Rick! I'll do more of these ; ).",
+        "published": "2025-03-05T06:49:02Z",
+        "parentId": "UgwZ_mtrHVqjF-4MjAx4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxEwIfGwW3u-zpzdNp4AaABAg",
+    "author": "@kubockferre5532",
+    "text": "Hi janos ,i thank you for this shematic and your focus on this,i appreciate .",
+    "published": "2025-02-21T00:33:55Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "You are most welcome!!! ;)",
+        "published": "2025-02-24T05:27:21Z",
+        "parentId": "UgxEwIfGwW3u-zpzdNp4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgzABhwOe6xhcoLhI2B4AaABAg",
+    "author": "@jimmiedean8035",
+    "text": "Schematics.... Awesome 👌.\nMaybe a cone shaped device could be installed in HV circuits like on HV power lines. To trick the cable/wire into thinking its a larger diameter. Preventing Lenz ring formation. And power feedback. \nAs zipshield etc. Prevents EM leakage. But not Lenz ring formation. 🤔",
+    "published": "2025-02-20T15:53:04Z",
+    "replies": []
+  },
+  {
+    "id": "Ugz60SvIDEkQlrcNN_x4AaABAg",
+    "author": "@Kenito005",
+    "text": "This is a great illustration of an antique Heathkit push-pull tube amplifier circuit, I've built many Heathkit kits back in the 1970's thru 80's and still have a few, im not a fan of push pull audio amplifiers, to me they are loud dynamic sound.",
+    "published": "2025-02-20T14:49:45Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "I second your experience, unmodified they sound loud, punchy, and rough. No subtlety. With DCLink caps in the power supply, film capacitors for coupling, high quality direct wiring they gain a lot of subtlety. About as subtle and delicate as a fine SET amp. With a ton of reserve power, and even more on top of that.",
+        "published": "2025-03-05T06:48:43Z",
+        "parentId": "Ugz60SvIDEkQlrcNN_x4AaABAg"
+      }
+    ]
+  }
+]

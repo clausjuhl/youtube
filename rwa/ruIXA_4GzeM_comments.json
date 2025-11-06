@@ -1,0 +1,170 @@
+[
+  {
+    "id": "UgxWI_969krVS-bIhJ54AaABAg",
+    "author": "@steven8417",
+    "text": "Jim Hagerman is the real deal.\nHe has an LC filter calculator on his site that has been invaluable to me.\nHis knowledge of circuits, as well as his engineering chops, are first-rate.\nA fantastic resource for the DIY crowd 👏",
+    "published": "2025-04-20T08:06:17Z",
+    "replies": []
+  },
+  {
+    "id": "UgzZ9GVQyn-tyLyNs4B4AaABAg",
+    "author": "@claytonesseff",
+    "text": "Just wanted to say that I greatly appreciate your channel and content and the way you present it. Keep up the amazing work!",
+    "published": "2025-03-12T01:46:15Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Thanks, that's a big compliment, I'm trying my best!",
+        "published": "2025-04-01T03:33:50Z",
+        "parentId": "UgzZ9GVQyn-tyLyNs4B4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugwa09jSFH0HScrBVjB4AaABAg",
+    "author": "@hagerman_amplification",
+    "text": "Fun fact: \"theflattire\" lives right here in town. \n\nYes, SNR is specified in many different ways, so impossible to compare between manufacturers. With the Trumpet the noise floor is defined  relative to 0.5mV. Hence, 70dB means input referred noise is 160nV. But ignore the marketing numbers and just listen! The Trumpet and Cornet both have very low hiss levels (no hum or buzz) that is well below a silent groove. Best way to test this is to drop the needle on a lead-in groove, then lift arm right before music plays. You will hear the noise floor drop quite a bit. And THAT is what is truly important. Having an SNR of one million dB would not make that lead-in groove any quieter. \n\nAnyhow, thanks for all the kind words!  :)",
+    "published": "2025-03-05T23:35:43Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "That's exactly what I experienced with all your phono stages. Absolutely zero contribution to noise floor. ;",
+        "published": "2025-03-10T08:05:23Z",
+        "parentId": "Ugwa09jSFH0HScrBVjB4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgzQ_bSItsyP7WuJAuR4AaABAg",
+    "author": "@Nihil1st1347",
+    "text": "Hello Janos! With this video you made me really glad. From reading the magazines I came to the conclusion, an inductive RIAA balancing is superior to everything else. To hear it is not, enlightens my future as a not so wealthy audio practicioner. So, to be able run my MC pick up, I also need that Zero box?",
+    "published": "2025-03-03T19:29:07Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "The new Trumpet has it inside already, the old versions did not have the MC step up. I think it's the implementation - inductive RIAA can be made to sound very good. The physics says it has higher potential than resistive RIAA, but often that potential is left untapped. A masterfully implemented resistive EQ phono can be a lot better than an otherwise exellent inductive one. It's like Karate vs Kung fu, which is better. It's not the style, it's the actual practicioner that makes the difference.",
+        "published": "2025-03-03T19:50:42Z",
+        "parentId": "UgzQ_bSItsyP7WuJAuR4AaABAg"
+      },
+      {
+        "author": "@Nihil1st1347",
+        "text": "@realworldaudio I was so amazed by the intro of a Sibirian phono pre of a company called NEM. The build their own chokes and transformers and made the whole thing weigh like 20 kilos also utilizing one half of a double triod. That was in the image hifi. Perhaps you never heard of it.",
+        "published": "2025-03-04T17:29:15Z",
+        "parentId": "UgzQ_bSItsyP7WuJAuR4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@Nihil1st1347 When they go to such extremes, we can expect very interesting things. Probably costs a lot... even if they wind the iron in Siberia ;",
+        "published": "2025-03-05T06:39:30Z",
+        "parentId": "UgzQ_bSItsyP7WuJAuR4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugz5RWSZZdyOvCwjuY54AaABAg",
+    "author": "@Mindartcreativity",
+    "text": "How did I get here? I thought there was evidence of a guy named Hagerman killing giants in the Sun Valley in 1616! What is this?🤣",
+    "published": "2025-03-03T18:00:54Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "That's hilarious! You made my day! :)",
+        "published": "2025-03-03T20:25:19Z",
+        "parentId": "Ugz5RWSZZdyOvCwjuY54AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxPcu3_4gL5A3G96s54AaABAg",
+    "author": "@NickP333",
+    "text": "Hey Janos. Great video! I love Jim’s designs, and again, he also builds guitar pedals too! A man after my own heart! I may even buy one of his cornet PCB’s and build it for a second system. Yeah, Nelli ! Thank you for gifting Janos that PCB! Very kind of you. 👍🎶😊 \nFor the price, I’ll,likely pick up a violin step up as well. \nAs you know, I also built an RCA phono stage as well. I didn’t use it for long though. I helped a buddy build his bottle head phono pre, but didn’t build it for him, as he had wished. lol. I recently ordered a couple PCB’s to build an older AN phono pre. The PCB’s seem to be of high quality, but I only use them as templates and hard wire the parts together. I have high hopes for it. It has a tube rectifier and a voltage regulator. We’ll see, and I’ll let you know how it comes out. \nThanks for the video, Janos!",
+    "published": "2025-03-03T16:47:36Z",
+    "replies": [
+      {
+        "author": "@NickP333",
+        "text": "I believe I mentioned before that when I built EAR 843p phono stages, I did a bunch of upgrades and modifications. which 3 of my friends have now….I’ve built 3 and am building my best version right now, hopefully for me. 😂 \nChanging the 12AX7 cathode follower to s 12AU7 by changing a few resistor values, the overall sound mellowed it out and made it much more pleasurable to listen to.",
+        "published": "2025-03-03T18:27:35Z",
+        "parentId": "UgxPcu3_4gL5A3G96s54AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@NickP333 Hi Nick, I have the same experience with 12ax7 vs 12au7 as cathode follower. The ax7 seems quite agressive, like a bunny on steroids. Changed my Dynaco PAS so the 2nd 12AX7 stage was a cathode follower... it made the sound a while lot better, but quite biting at the same time. Also, it was easy to overdrive. Fun though.",
+        "published": "2025-03-03T21:01:42Z",
+        "parentId": "UgxPcu3_4gL5A3G96s54AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugxapg1IzM4WwPq8bDh4AaABAg",
+    "author": "@brucermarino",
+    "text": "Janos, excellent work again my friend! Thanks and blessings!",
+    "published": "2025-03-03T14:23:23Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Hello Bruce, cheers! ;",
+        "published": "2025-03-03T19:50:59Z",
+        "parentId": "Ugxapg1IzM4WwPq8bDh4AaABAg"
+      },
+      {
+        "author": "@brucermarino",
+        "text": "@realworldaudio  And you sir!",
+        "published": "2025-03-03T19:59:59Z",
+        "parentId": "Ugxapg1IzM4WwPq8bDh4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxYgdsRYxO-mkaL41V4AaABAg",
+    "author": "@hugobloemers4425",
+    "text": "Hi Janos, that is an interesting review. I had a look and the Cornet and it is actually a very straight forward design with no trickery in the schematics. If it can compete with a 5K phono stage, is that because the others ask too much? It seems so.",
+    "published": "2025-03-03T14:03:48Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "I think the high end phono market is really inflated in price, however, Jim is asking the absolute minimum for his products. He does it for passion, and not to get super rich. \nAlso, there is no need for a super complex architecture for a very high level implementation. The shorter the signal path, the least alterations occur to the sound. (Of course, one has to find as short as possible but not any shorter...)    \nIn general: lesser complexity well implemented allows for greater musicality and nautral sound, while a high complexity implementation favors more stunning sound but less connection to music.",
+        "published": "2025-03-03T20:22:02Z",
+        "parentId": "UgxYgdsRYxO-mkaL41V4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "Ugy2JKIFX6OIU-A3qBd4AaABAg",
+    "author": "@jimmiedean8035",
+    "text": "👍",
+    "published": "2025-03-03T13:28:59Z",
+    "replies": []
+  },
+  {
+    "id": "Ugwt5KMzMqgZt2PobLx4AaABAg",
+    "author": "@Thiago_S..",
+    "text": "Hi Janos, what a timely video! Last week I saw an user on Pearl Acoustics channel posting that his trumpet MC is not musical at all in his system and he is not being able to improve it with the tips he received so far. I recommended him to post here, so hopefully he will chime up especially with this video and maybe you or another user with more experience than me could try to help him on what might be happening?",
+    "published": "2025-03-03T11:32:18Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Yes, I would welcome him posting about his experience. I suspect that it's a systems synergy thing, I wonder what system he has, and what phono was in his system that he found musical. This subject deserves a video... ; ) Obrigado Thiago! ; )",
+        "published": "2025-03-03T20:23:21Z",
+        "parentId": "Ugwt5KMzMqgZt2PobLx4AaABAg"
+      },
+      {
+        "author": "@Thiago_S..",
+        "text": "@realworldaudio Oi Janos, IIRC was a rega turntable, and Hana cartridge but I am not sure anymore and dont know the rest. It seemed there could be more to it than system sinergy, as I think he also mentioned about being muddy sounding somehow. I thought maybe cartridge loading etc. Hope he shows up..... Looking forward to hear your thoughts on the future video about the piccolo zero and if possible to understand more about the idea of zero input impedance. Thank you and all the best, Thiago",
+        "published": "2025-03-04T07:32:43Z",
+        "parentId": "Ugwt5KMzMqgZt2PobLx4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@ JIm's phons work extremely well with Regas. I suspect there's something not right with the table setup, the Trumpet is as clear and transparent as it gets. To tell the truth, I do not know about the physics of zero input impedance devices, I am virtually illiterate of unusual solid topologies. I've been thinking about having Jim over, and do an interview for the channel on how it works. ;",
+        "published": "2025-03-05T06:42:46Z",
+        "parentId": "Ugwt5KMzMqgZt2PobLx4AaABAg"
+      },
+      {
+        "author": "@Thiago_S..",
+        "text": "@ hi Janos, I think it is an awesome idea to do an interview with Jim, hope that works out!!",
+        "published": "2025-03-05T08:45:32Z",
+        "parentId": "Ugwt5KMzMqgZt2PobLx4AaABAg"
+      }
+    ]
+  }
+]

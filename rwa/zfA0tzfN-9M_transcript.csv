@@ -1,0 +1,952 @@
+start,duration,text
+0.359,5.761,hello this is yanos It's Riv audio and
+2.679,6.801,this video is for Ivan about modifying
+6.12,7.08,the heath kit W1 or W2
+9.48,6.159,for taking higher B+ Supply running at
+13.2,4.44,higher voltages what else do we need to
+15.639,4.841,modifying the original
+17.64,7.399,circuitry and uh what else to look for
+20.48,8.08,and uh this video is I think is also
+25.039,7.321,applicable if you are looking at other
+28.56,7.88,uh similar topology pushpull
+32.36,6.44,amplifiers um this you will see uh
+36.44,5.799,what's uh what what I'm going to talk
+38.8,6.439,about so in the case of the he kit W2
+42.239,6.48,you see that this is the amplifier
+45.239,6.241,schematic so it doesn't show the B+
+48.719,3.921,Supply so now I'm just talking about the
+51.48,5.64,amp
+52.64,9.68,part and uh on the bottom this like 4 3
+57.12,9.76,2 1 there this this is the input so this
+62.32,10.08,is where the amplifier Chassy gets the
+66.88,8.08,uh voltage from the other chassis which
+72.4,5.32,is the B+ Supply and the filament
+74.96,7.519,voltage Supply so it it's supplied by
+77.72,8.039,anical cord and and the number
+82.479,5.96,four uh VRE that and number three so
+85.759,8.241,number three is ground number four is B+
+88.439,8.68,and one and two those are the uh the
+94.0,6.2,filaments uh vires and then all of all
+97.119,7.201,four tubes are the filaments are
+100.2,6.879,connected together in series so so on
+104.32,6.0,this side of the schematic it shows the
+107.079,5.881,input from the umbilical cord and as you
+110.32,5.439,see it has also these numbers on the
+112.96,7.28,other side which might confuse people
+115.759,7.64,but this is it this is the output for a
+120.24,6.519,preamplifier because you can attach a
+123.399,8.441,preamplifier a heath kit preamp to the
+126.759,9.041,heath kit amp and that uses the uh power
+131.84,8.64,supply of the W2 or W1
+135.8,9.12,to uh Supply the preamp both with heater
+140.48,7.399,power and high voltage B+ voltage so in
+144.92,5.92,our case we are disregarding the preamp
+147.879,5.601,out because we are not going to put
+150.84,5.479,preamplifier uh but if you want to you
+153.48,5.56,can that's your choice but it's not
+156.319,5.84,needed for now and just be cautious that
+159.04,5.76,this is not where you connect the high
+162.159,5.961,voltage you connect it here on the
+164.8,6.6,umbilical input side I think this is
+168.12,5.88,just something uh just for
+171.4,5.559,starters so this is what I've shown in
+174.0,5.64,my previous video the the schematics for
+176.959,5.441,the original Heath kit and I mentioned
+179.64,6.12,the the W2 version and I mentioned that
+182.4,5.0,the 588 ons I used instead of these
+185.76,3.839,tubes I used
+187.4,4.16,807 so now I'm going to show the
+189.599,5.36,schematics for
+191.56,6.599,that uh if it would Advance yes it
+194.959,5.36,Advanced so now actually what I'm
+198.159,3.521,showing now is the schematics for the
+200.319,4.681,heath key
+201.68,7.52,W1 which is almost the same as the W2
+205.0,7.12,just using 807 tubes and the other
+209.2,5.56,difference is it also has uh this is the
+212.12,5.64,feedback loop and it has a little
+214.76,6.44,different uh feedback it it's it has
+217.76,7.199,higher feedback resist I mean which
+221.2,7.36,means a lower feedback resistor creating
+224.959,6.92,a higher feedback compared to the
+228.56,5.8,5881 so as you see that was one thing
+231.879,4.321,that they did that for the newer Heath
+234.36,6.159,kit they
+236.2,7.679,uh they took the feedback a little bit
+240.519,7.121,down compared to the
+243.879,7.241,807 however there are several things
+247.64,6.439,still in question and one of that is
+251.12,5.72,that in the he kit W1 the the supply
+254.079,3.801,voltage that we get here at at the pin
+256.84,5.32,number
+257.88,6.64,four I think that's about uh 410 volts
+262.16,7.68,or something like that
+264.52,7.28,so and what I did because I didn't know
+269.84,7.359,what was the original Supply voltage
+271.8,10.399,here that I built it 20 years ago with
+277.199,8.0,475 volts as the source for the B+ and
+282.199,7.081,it worked perfectly however there's
+285.199,7.241,certain things that you must observe if
+289.28,6.199,you increase the plate voltage I mean
+292.44,6.52,the as a side effect the plate voltages
+295.479,8.041,will increase on all of the tubes but
+298.96,7.16,and the 6sn 7 is actually an extremely
+303.52,5.8,rugged tube and and and can handle
+306.12,6.24,monstrously high plate voltages you can
+309.32,5.56,even run them with 3 400 volts on the
+312.36,5.76,plate and in the schematics they are run
+314.88,5.72,below 2 200 volts on the plate so don't
+318.12,6.359,worry about that what you need to worry
+320.6,6.84,is the voltage of the resistors which if
+324.479,5.241,you put higher current on them higher
+327.44,6.56,voltage higher means higher current as
+329.72,7.479,as well and the two watt values will be
+334.0,5.479,unsufficient and not as stable so you
+337.199,3.881,might want to oversize that we will get
+339.479,4.521,into that
+341.08,8.119,soon however the most important is that
+344.0,8.56,the 807 tube it while it can handle
+349.199,6.801,exceedingly high plate voltages you can
+352.56,9.759,stably operate an 807 even with
+356.0,9.52,800 volts on the plate but the uh screen
+362.319,7.121,this is the connection number two it uh
+365.52,4.88,must not see higher than 300 volts on
+369.44,4.96,the
+370.4,6.04,screen and uh what you can do with that
+374.4,5.519,uh is that
+376.44,5.479,um most people would say here nothing
+379.919,6.641,you you can run you cannot run it in
+381.919,8.28,triod mode unless you Max it out at 300
+386.56,6.28,wats and then however uh they've done a
+390.199,7.0,lot more research uh and experimentation
+392.84,8.32,with the 807 tubes and there's the STC
+397.199,7.641,uh tube uh data sheet that I found which
+401.16,7.039,is the most extensive uh tube data
+404.84,7.52,sheet of that I have known that has been
+408.199,7.961,generated for any vacuum tube and it's
+412.36,6.08,about 30 or 40 pages long is just an
+416.16,4.8,absolute incredibility it's it's a
+418.44,4.8,manual so for those of you who know
+420.96,5.4,about tube data sheets they're usually
+423.24,5.6,one or two pages long and some go as far
+426.36,5.8,as three or four pages but that's really
+428.84,7.079,rare and in the case of this tube there
+432.16,6.439,was so much application data gained from
+435.919,4.081,from its uh massive absolutely massive
+438.599,5.04,use in
+440.0,6.08,telecommunication that they generated U
+443.639,5.56,30 40 pages just as the basic
+446.08,6.44,information for this tube and and where
+449.199,6.241,what I I found in this uh data sheet is
+452.52,5.92,that it says that you can run it in
+455.44,6.479,triode mode with way higher voltages
+458.44,6.719,than 300 volts on the plate just this
+461.919,5.84,voltage that connects the screen to the
+465.159,6.16,plate you need to increase it
+467.759,8.761,drastically and the STC data sheet
+471.319,8.72,recommends uh 10 kilohms per 100 volt
+476.52,4.799,Beyond 300 volt that for for stability
+480.039,6.241,and
+481.319,9.801,Longevity and uh and what I did is that
+486.28,7.919,uh in in my he kit I used a 2 kiloohm
+491.12,6.72,resistor so I tied it with a 2 kiloohm
+494.199,6.641,resistor to the plate and I used a 3vt
+497.84,6.28,resistor there so here you just have to
+500.84,6.359,be sure that uh you use a a
+504.12,5.919,substantially high voltage resistor to
+507.199,6.84,tie the screen to the plate for the
+510.039,7.44,reason that that with the AC signal with
+514.039,5.841,the fluctuations that you see it it
+517.479,4.641,might see very high
+519.88,5.24,voltages and very high voltage
+522.12,5.6,fluctuations and uh and and the
+525.12,4.76,resistors when you have a very low
+527.72,6.0,voltage resistor they don't have high
+529.88,8.56,voltage tolerance and they will burn out
+533.72,7.64,and um and actually in this operation in
+538.44,6.36,my not in in my Heath but in my unpacks
+541.36,6.719,that I currently have I did burn out the
+544.8,5.96,resistors here so it's not just
+548.079,5.161,something that that oh you know people
+550.76,5.759,say and it never happens it does happen
+553.24,5.56,so in my unpacks where I'm it's running
+556.519,5.641,almost the same topology at least the
+558.8,7.479,power tubes I run in the same
+562.16,8.48,configuration and there I have 560 Vols
+566.279,8.12,on the plate and I had 2.7 kilm
+570.64,9.199,resistance there and two resistors in
+574.399,8.521,series a total of 4 watts and and even
+579.839,5.761,that wasn't enough it it ared through
+582.92,6.96,and burned through and
+585.6,6.72,uh and the amplifier is not happy after
+589.88,4.36,that and interestingly the tubes were
+592.32,4.12,not damaged so it's still was enough to
+594.24,4.88,protect the tube but it did Buzz the
+596.44,4.76,buzz the amp and and I could see that
+599.12,4.56,the resistors were burned out so I
+601.2,5.879,replaced them and I added substantially
+603.68,5.399,higher resistance to that but just be
+607.079,5.921,mindful that with with the
+609.079,6.841,recommendation of the manual uh they
+613.0,8.92,recommend 10 times higher value like 25
+615.92,9.68,kilm in the case of 550 volts um I was
+621.92,9.56,using much less because for many many
+625.6,9.479,years uh it was fine but but apparently
+631.48,9.24,even if you like in my case I'm running
+635.079,8.361,my amps it's on like at 6 to8 hours a
+640.72,5.919,day and every day so that that's how
+643.44,6.6,much usage it got and I noticed this
+646.639,6.361,happening after several years 3 years or
+650.04,7.08,so so that's incredibly High number of
+653.0,6.32,hours and even then um actually it
+657.12,4.48,happened when I haven't used the amp for
+659.32,5.04,for half a year or so and then when I
+661.6,5.88,turned on it it wasn't
+664.36,5.599,happy so that's about it I think that
+667.48,5.039,was a really long winded story but to
+669.959,6.481,emphasize that here you need something
+672.519,6.601,much higher uh voltage than necessary
+676.44,5.76,and now I'm just going to the next page
+679.12,7.76,so now I'm showing actual values and
+682.2,10.52,here uh I give you like a range of
+686.88,8.32,voltages from 4007 25 volt to 550 volts
+692.72,6.559,Supply voltage for the
+695.2,8.52,B+ and um and
+699.279,7.041,actually um so in my case I used 475 but
+703.72,7.84,I would say you could go as high at five
+706.32,8.04,as 550 Vols higher than that um I
+711.56,5.519,recommend it only in 2 cases one that
+714.36,5.56,you don't use an umbilical for that you
+717.079,6.361,have you build it into a single
+719.92,6.84,chassis uh I would not trust running a
+723.44,5.24,cord with 600 volts running through it
+726.76,3.759,it just too risky I
+728.68,7.159,think
+730.519,7.921,um and and what else for 600 Vol also
+735.839,6.881,that's uh 600 watt is just super
+738.44,7.92,dangerous so if you are not used to it
+742.72,6.919,then don't just don't if also even if
+746.36,5.76,you are used to 400 volts 450 Vol
+749.639,5.801,something like a stereo 70 like a dyo
+752.12,8.279,stereo 70 even in this case in that case
+755.44,9.12,going for 500 volts that's a major major
+760.399,6.44,jump in risk and and and what what an
+764.56,7.0,electrocution does to you in case you
+766.839,7.881,get yourself zapped with it if if if 450
+771.56,6.079,volt zaps you that's pretty darn bad but
+774.72,5.44,if 500 wat zaps you that's 10 times
+777.639,5.88,worse yes the difference doesn't sound
+780.16,7.119,much it's just 50 Vols more but it it
+783.519,7.601,feels 10 times worse so so that's why I
+787.279,6.281,would caution everyone if you are
+791.12,6.959,planning to up the voltage you are
+793.56,6.519,working with never ever just jump
+798.079,4.76,voltages
+800.079,7.681,significantly always choose a project
+802.839,9.201,which is just like 10% or maybe
+807.76,7.879,15% High higher than what you are used
+812.04,7.799,to in in this range when you are getting
+815.639,6.921,close to 500 volts and do not do sudden
+819.839,5.68,changes like you you you are comfortable
+822.56,5.519,working with 450 volts and then you go
+825.519,5.801,for 600 WS don't do that you will kill
+828.079,6.921,yourself don't don't just make sure just
+831.32,7.879,go baby steps because with each small
+835.0,8.04,increase in voltages Beyond 400 volt the
+839.199,8.2,risks and Hazards exponentially increase
+843.04,6.919,and you must take your time learning and
+847.399,6.481,adapting to working with Higher and
+849.959,7.721,Higher voltages and being uh and you
+853.88,7.319,need just exponentially more
+857.68,7.92,experience working with circuits and and
+861.199,5.921,you need to have safety and practices
+865.6,4.2,absolutely
+867.12,6.8,ingrained if you want to go anywhere
+869.8,6.719,close to 500 Vol so above 400 Vol you
+873.92,5.56,must be really really cautious of that
+876.519,6.44,so that's why I really want to just
+879.48,7.479,super emphasize that that don't don't
+882.959,7.401,even though I I I share with you that uh
+886.959,6.961,the 807 tube likes higher and higher
+890.36,7.0,voltages but do not just mindlessly go
+893.92,6.88,for very high voltage because uh if you
+897.36,6.76,are not ready for that yet then you will
+900.8,6.039,have two results only killing yourself
+904.12,4.76,and burning your house down and and and
+906.839,5.44,you don't want either of that so that's
+908.88,8.12,my extremely dire warning also one more
+912.279,8.601,warning is that uh the 807 tubes they
+917.0,5.6,they love so this is the range that that
+920.88,5.12,it loves
+922.6,7.159,475 Vols that's where it starts to wake
+926.0,6.199,up and up to 550 volt
+929.759,5.721,that's that's what it really loves and
+932.199,6.0,when you increase the B+ to 600 volt it
+935.48,6.479,doesn't sound good at 600 wat I didn't
+938.199,6.32,like it or what you could do is you need
+941.959,5.761,a very different load very different
+944.519,7.081,output Transformer but then uh these
+947.72,7.4,Transformers that these heat W1 W2 have
+951.6,6.52,or the unex amplifiers using 8 to seven
+955.12,6.32,tubes uh all of these vintage Gear with
+958.12,9.399,these p Transformers they are not
+961.44,10.959,suitable for 600 to 650 volt supplies so
+967.519,7.76,that 600 650 v+ range that will give not
+972.399,5.601,good sound so you with these
+975.279,5.24,Transformers you either stick to this
+978.0,8.399,range this voltage range Supply voltage
+980.519,11.8,range that I show or go to 700 to 7 to
+986.399,8.56,800 Volt range maybe even 8 820 watt
+992.319,7.32,that was the most that I ever tried but
+994.959,7.32,I didn't feel safe with 820 volt so I
+999.639,5.32,made a compromise and and currently I'm
+1002.279,8.24,I'm using in my set
+1004.959,9.12,amplifier uh 760 wats but that requires
+1010.519,7.721,yet another level of awareness and
+1014.079,7.2,experience with handling gear and if you
+1018.24,5.959,do not have three multimeters then don't
+1021.279,6.56,go there because in in that 700 voltage
+1024.199,6.081,range 700 Volt range you need at least
+1027.839,5.281,three meters because you have to connect
+1030.28,4.919,your meters before you turn your amp on
+1033.12,5.04,there's no poking around in the Chassy
+1035.199,7.041,because that's going to guaranteed that
+1038.16,6.639,you will get killed with 700 volt even
+1042.24,6.799,if the probe not not touching like just
+1044.799,7.081,a quter inch next to the VRE it will AR
+1049.039,5.76,through that already so it's it's it's
+1051.88,7.0,not it's no joke this is where really
+1054.799,6.641,bad things start to happen 475 volt 500
+1058.88,6.32,volt is not that range
+1061.44,6.599,yet but but it's it's still absolutely
+1065.2,5.76,no joke especially if you build your
+1068.039,5.481,power supply with with film capacitors
+1070.96,5.04,when you use the the dealing capacitors
+1073.52,6.039,I use these ceiling capacitors these are
+1076.0,6.84,film capacitors that have virtually no
+1079.559,5.081,internal resistance virtually no
+1082.84,5.36,internal
+1084.64,8.039,inductance and they are capable to
+1088.2,7.64,release charge immediately and they just
+1092.679,8.0,zap you a lot worse compared to
+1095.84,8.0,electrolytic capacitors so that's why uh
+1100.679,4.441,you have to be extremely cautious even
+1103.84,5.44,with
+1105.12,7.559,475 volt and if you want to work on on
+1109.28,6.279,uh on these Tu amps and two bamps in
+1112.679,8.081,general just make it uh
+1115.559,8.6,General uh practice to bleed all the
+1120.76,6.08,voltages before you start poking around
+1124.159,6.041,in the chesty when you power it off and
+1126.84,6.52,you and you work on it to do things just
+1130.2,6.76,always make sure even before you start
+1133.36,6.6,poking around first measure with your
+1136.96,6.959,multimeter the the high voltage measure
+1139.96,8.04,it like five times just in case maybe if
+1143.919,8.401,you sometimes if you don't touch your
+1148.0,6.08,probe your meter properly then you might
+1152.32,5.28,think that there's no voltage in there
+1154.08,5.76,your multimeter shows nothing but then
+1157.6,6.0,you just it need to move the probe a bit
+1159.84,5.959,and oops I have 500 volts in there so it
+1163.6,5.12,happened to me so many times that that
+1165.799,5.441,with the meter I measured oh there's no
+1168.72,5.76,no voltage there nothing and I start
+1171.24,7.84,working on it and huge huge zapping
+1174.48,7.76,sound and Flash like steering white
+1179.08,6.44,light and then the smell of burnt plasma
+1182.24,6.6,and then uh part of my screwdriver
+1185.52,7.519,missing that that that just got turned
+1188.84,7.04,into plasma by me discharging the uh
+1193.039,7.321,either the ceiling cap or an oil field
+1195.88,9.12,cap the old oil field capacitor can also
+1200.36,7.24,just uh discharge extremely fast and and
+1205.0,5.919,the bad thing with old field capacitors
+1207.6,6.199,is that they recharge so once you drain
+1210.919,6.961,the power supply they have memories and
+1213.799,6.561,they will build up a partial charge so
+1217.88,7.88,so if you work with oil field capacitors
+1220.36,9.04,in your power supply you must uh hook on
+1225.76,7.279,bleeder resistors and keep them there to
+1229.4,6.6,prevent uh the old caps gaining back
+1233.039,7.081,their memory once that that's how I
+1236.0,7.6,turned um part of my screwdriver into PL
+1240.12,7.039,plasma that I have discharged the the
+1243.6,8.04,oil cap in my power supply it it was it
+1247.159,7.241,had 450 volts there and uh I drained it
+1251.64,6.56,to zero and then waited half an hour an
+1254.4,4.72,hour and then just before working on it
+1258.2,4.2,I just
+1259.12,6.28,shorted the two leads of the oil cap
+1262.4,6.2,with my screwdriver and then bang it was
+1265.4,6.04,like like a lightning it was as as
+1268.6,5.72,bright light as lightning and and and
+1271.44,6.08,like thunder deafening and then part of
+1274.32,6.64,my screwdriver missing where it touched
+1277.52,5.279,the lead so so this is no joke and that
+1280.96,3.959,was the screwdriver it could have been
+1282.799,5.24,my hand and my life
+1284.919,6.921,so really really I'm I'm telling you
+1288.039,7.921,this story is because just to ingrain
+1291.84,7.12,that how how dangerous it is
+1295.96,5.959,and and this is something that I had to
+1298.96,6.079,learn compared to working on things like
+1301.919,8.041,the dino Co stereo 70 or my darling
+1305.039,6.601,amplifier which go up to 450 volts DC
+1309.96,4.28,and and you might say this is not much
+1311.64,4.56,more than that but yes it's it's a lot
+1314.24,4.52,more
+1316.2,6.359,uh anyway
+1318.76,7.56,so here we are I'm showing you now uh my
+1322.559,7.041,recommendations for for the values and
+1326.32,5.76,um where shall we start so let's let's
+1329.6,5.24,start with where I ended on the previous
+1332.08,5.199,page which is these resistors on the
+1334.84,6.56,that tied the screen to the plate of the
+1337.279,7.76,output tube the 807 tube and um I made
+1341.4,8.759,the colors like red that that correspond
+1345.039,9.281,to the 4007 so if you have 4 75 volt as
+1350.159,8.841,your B+ then I recommend at least a 6
+1354.32,7.76,kilm resistor which is at least 3
+1359.0,6.919,Watts uh you can also use maybe like two
+1362.08,6.88,wat resistors but then use two 3 kiloohm
+1365.919,4.081,ones in series but even in that case I
+1368.96,5.52,would just
+1370.0,10.159,recommend 3wt 3 kilm resistors in series
+1374.48,9.48,for safety and if you go for 5 50 Vol DC
+1380.159,8.321,then I I recommend at least a 10 kiloohm
+1383.96,6.36,resistor at least 3 watt or you can also
+1388.48,6.36,split it into
+1390.32,9.08,5K plus 5K two 5 kilm resistors each of
+1394.84,8.199,them 3 watt in series and that will be
+1399.4,6.2,working there very solidly if you use
+1403.039,5.76,smaller resistors there two things will
+1405.6,5.679,happen one your unit your amplifier
+1408.799,6.161,might just fail at one of the
+1411.279,6.841,startups and number two it will age the
+1414.96,5.8,tube the power tube so so it will lead
+1418.12,5.679,to premature tube
+1420.76,4.799,aging so that's why it's it's really
+1423.799,4.681,important that's why I gave it a
+1425.559,6.641,different color now there's another uh
+1428.48,6.12,red blue thing here this is a resistor
+1432.2,5.0,that was not there in the original
+1434.6,6.12,schematics so after you get the high
+1437.2,6.88,voltage and it Fe needs the output stage
+1440.72,6.6,then you go and you feed your driver
+1444.08,6.52,Stage face face spitter and input stage
+1447.32,5.64,but uh in the original schematics you
+1450.6,5.36,fed it directly with the same voltage
+1452.96,6.36,that the power tubes are receiving here
+1455.96,6.16,if you are using 475 volt I would just
+1459.32,5.64,recommend placing a 12 kilohm resistor
+1462.12,7.279,just to drop a little bit of voltage at
+1464.96,10.199,3 Watts rating if you run 550 volt DC
+1469.399,9.4,then put in a 25 kilm resistor 6 wat
+1475.159,7.361,rated and then that will supply all of
+1478.799,4.921,these um all of these tubes the two six
+1482.52,6.279,and
+1483.72,8.0,sevens and then for those 6 SN 7s uh
+1488.799,5.201,there's like two uh bypass capacitors
+1491.72,4.199,the original design asked for 20
+1494.0,6.84,microfarad at
+1495.919,8.36,450 Vols for both uh
+1500.84,7.88,stages uh what I
+1504.279,6.721,recommend is the go go for 50 microfarad
+1508.72,6.679,and 600 volt
+1511.0,9.24,rated and uh I would say always like
+1515.399,9.241,rate these as high as the potential B+
+1520.24,7.72,input is uh and and here I would
+1524.64,6.039,recommend also to use those CET dcing
+1527.96,5.959,caps or you can use Panasonic dising as
+1530.679,5.521,well and those are film capacitors you
+1533.919,5.281,can use other brand fil capacitors as
+1536.2,5.28,well or mundorf or whatnot but that will
+1539.2,6.0,be possibly a lot more
+1541.48,6.28,expensive uh very pricey Endeavor good
+1545.2,6.359,sound though but you don't have to pay a
+1547.76,7.84,king's Ransom you can use camat dcing
+1551.559,9.161,those are Swedish capacitors and uh it
+1555.6,8.28,sounds exactly as a mondorf Evo oil you
+1560.72,4.72,can't change can't tell the sound
+1563.88,3.679,between the two of them they have the
+1565.44,7.28,same Sonic
+1567.559,10.72,signature and uh what else so I think
+1572.72,10.76,now uh we started out uh now with with
+1578.279,9.321,the the the supply so here uh so we
+1583.48,7.199,added one resistor from 12K to 25k
+1587.6,5.84,depending on the B+ you are feeding it
+1590.679,5.441,and then after that just keep the same
+1593.44,4.16,value drop resistors for these stages
+1596.12,4.64,22k
+1597.6,6.679,33k but I would increase the wattage it
+1600.76,7.76,it shows here 2 watt I would up it to 3
+1604.279,6.28,Watts for operational safety and 33k I
+1608.52,3.72,would use something like four or five
+1610.559,5.0,watt
+1612.24,7.679,rated um probably 3 watt would be enough
+1615.559,5.521,but just in case let's go co uh higher
+1619.919,5.0,it won't
+1621.08,7.24,hurt and uh and
+1624.919,5.961,then now let's look at the input stage
+1628.32,4.76,now we are done with the power supply
+1630.88,5.36,part so let's let's look at the signal
+1633.08,6.319,part at the amplification chain so here
+1636.24,7.679,they have a capacitor in front of the
+1639.399,9.4,input tube this is just to decouple uh
+1643.919,8.201,the the inputs so if just in case there
+1648.799,6.681,was some mess up and some DC coming in
+1652.12,6.4,that capacitor blocks the DC nowadays we
+1655.48,6.679,don't have defects with with the preamps
+1658.52,4.639,like that anymore so that's noways like
+1662.159,4.161,an
+1663.159,5.921,unnecessary safety feature although I
+1666.32,6.56,have to add that sometimes if you put a
+1669.08,6.599,capacitor in front of your input tube it
+1672.88,6.84,can happen sometimes if you have like uh
+1675.679,7.961,picking up some uh
+1679.72,8.319,Str noises from through your
+1683.64,6.44,interconnect picking up uh Emi RFI
+1688.039,6.0,sometimes if you have a capacitor in
+1690.08,6.8,there that can help and uh and and
+1694.039,7.801,peculiarly even though a capacitor in
+1696.88,9.039,itself is verse sound than no capacitor
+1701.84,6.48,but if you have some kind of uh RFI Emi
+1705.919,6.88,pickup through your interconnect and you
+1708.32,6.52,put a capacitor there it will uh make S
+1712.799,3.88,make it sound better it will sound more
+1714.84,4.4,relaxed more
+1716.679,5.561,natural and then on the in the original
+1719.24,7.0,design there is a
+1722.24,6.72,470k input resistor there that that's
+1726.24,5.08,the and uh you can you can make it
+1728.96,5.68,smaller you can make it like U you can
+1731.32,6.079,even put like a 100K pot in there and
+1734.64,4.48,then that's your volume control for your
+1737.399,4.16,amplifier
+1739.12,4.399,and uh and then that's it you don't even
+1741.559,4.641,need a preamp you you you have the
+1743.519,7.52,volume control built in there or you can
+1746.2,7.16,just put in a 100K to a 200k resistor
+1751.039,4.48,just to fix it there now if you put
+1753.36,5.679,lower resistor there than
+1755.519,7.52,470k then you need to increase the input
+1759.039,5.401,capacitor size so if you half it and
+1763.039,6.36,let's say
+1764.44,8.4,220k then you double the capacitor to .1
+1769.399,7.681,microfarad and if you drop it to 100K
+1772.84,7.48,then it's 2 microfarad and I would say
+1777.08,7.04,you can go even larger than that like up
+1780.32,5.92,to like one microfarad just
+1784.12,4.039,to uh
+1786.24,6.319,experiment
+1788.159,7.801,however there's also something
+1792.559,7.041,uh I talk about that later not not
+1795.96,5.48,here other thing now the the cathode
+1799.6,4.959,resistor for the input tube it's
+1801.44,4.76,originally a 470 Ohm resistor they did
+1804.559,6.761,not specify the wattage I would
+1806.2,10.12,recommend put here a 560 or 570 ohm I I
+1811.32,7.92,think 560 there's no 570s 560 ohm 2 wat
+1816.32,5.52,resistor if you put a 610 that's fine
+1819.24,7.24,too don't worry I I would just put a
+1821.84,8.439,tiny bit bigger than the 470 rated at 2
+1826.48,6.16,wats and then for the load for that to
+1830.279,5.921,just keep it the same
+1832.64,6.36,47k and at 34
+1836.2,6.4,watts and then now we are going to the
+1839.0,7.399,face splitter so face splitter had 22k
+1842.6,8.0,at the cathode 22k on the plate and I
+1846.399,7.201,would just increase it to 27k 5 watt
+1850.6,5.679,each and then the signal is going
+1853.6,5.0,through originally through uh
+1856.279,6.921,0.5 microfarad
+1858.6,7.4,capacitor and uh and if you are keeping
+1863.2,6.88,the feedback as is then keep these
+1866.0,7.36,capacitor values as they are if we are
+1870.08,5.88,to decrease the feedback then we can
+1873.36,7.64,increase the capacitor
+1875.96,6.959,values so let's go uh maybe let's let's
+1881.0,5.08,just move
+1882.919,5.12,my move it to somewhere else so you can
+1886.08,4.52,see
+1888.039,6.081,so now you can see here the what I'm
+1890.6,5.039,listing here so originally the W2
+1894.12,4.96,circuit has a
+1895.639,6.241,6.8k feedback resistor here bypassed by
+1899.08,8.839,a 47 picofarad
+1901.88,10.759,capacitor and the W1 or wa1 has a 3.3k
+1907.919,8.72,resistor but no capacitor across this is
+1912.639,6.0,not as stable and I would recommend to
+1916.639,5.841,use that
+1918.639,6.601,6.8k bypassed by a 47 picofarad
+1922.48,7.12,capacitor and then you can increase this
+1925.24,5.52,to even up to2 microfarad and use the
+1929.6,4.079,good
+1930.76,5.24,highquality uh coupling capacitor film
+1933.679,5.6,coupling capacitor there same thing for
+1936.0,7.159,the other part for driving the other
+1939.279,7.321,part of the pushpull pair2 microfarad
+1943.159,5.24,now you can go decrease try and decrease
+1946.6,5.6,the the feedback loop first
+1948.399,9.12,such as go for like 20K + 16 picofarad
+1952.2,8.839,or even better 50k + 10 picofarad and in
+1957.519,6.52,that case you can go even higher like 6
+1961.039,6.281,microfarad for this capacitor the reason
+1964.039,6.0,for that is that
+1967.32,7.359,uh that when you have a smaller
+1970.039,7.561,microfarad capacitance here that uh that
+1974.679,7.0,cuts that limits the low frequencies
+1977.6,7.0,that can be passed through that
+1981.679,6.12,capacitor and uh and that it needs to be
+1984.6,5.6,limited to keep the feedback loop stable
+1987.799,6.48,and if we are decreasing the feedback
+1990.2,7.8,loop then we can put a larger capacitor
+1994.279,5.601,there and it still will not destabilize
+1998.0,6.44,the feedback
+1999.88,8.2,loop um however it's up to you uh try
+2004.44,6.4,out probably A2 microfarad capacitor
+2008.08,5.559,will be sufficient here even if you
+2010.84,5.959,decrease the feedback loop
+2013.639,6.321,significantly by going to the 50k 10pf
+2016.799,8.24,version or you can completely omit the
+2019.96,7.439,feedback loop um and if your loudspeaker
+2025.039,6.36,and and the rest of your system is on
+2027.399,7.64,point then the no feedback version will
+2031.399,7.28,give you the most uh intricate most
+2035.039,5.201,Humane most natural most uh
+2038.679,3.48,I would say what people would say
+2040.24,5.319,musical or magical
+2042.159,6.48,sound but if your s rest of the system
+2045.559,6.56,is not ready for yet then you might need
+2048.639,6.161,some feedback for for uh more
+2052.119,6.04,satisfactory sound and that amount of
+2054.8,5.64,feedback is also uh an indication like
+2058.159,5.401,how's the rest of your system
+2060.44,6.6,doing uh and of course you can grow in
+2063.56,7.16,any direction you want but the the
+2067.04,7.92,ability to to run without feedback will
+2070.72,6.72,be a Sure Fire way to tell you that you
+2074.96,5.439,are growing towards a system
+2077.44,6.52,implementation that allows
+2080.399,6.841,to get more of the interpretation of the
+2083.96,6.959,music and uh when you are using the the
+2087.24,7.04,feedback and high feedback then this
+2090.919,6.241,amplifier will be absolutely phenomenal
+2094.28,4.64,with rock music and pop music music
+2097.16,3.52,recording in the'
+2098.92,5.28,70s
+2100.68,6.0,but it won't get you as much with
+2104.2,5.639,classical music barck music large
+2106.68,6.52,Orchestra will it will still be quite
+2109.839,7.081,smashing even with that really powerful
+2113.2,6.68,very Dynamic large scale but uh you
+2116.92,6.919,won't have those nuances that you would
+2119.88,6.6,get let's say with a 2 A3 or or a 300b
+2123.839,6.76,amplifier on the mid-range or like a
+2126.48,6.28,fine tone changes in the violin or find
+2130.599,4.441,layers of interpretation and as you
+2132.76,4.48,decrease the global feedback you will
+2135.04,4.12,access that more and more but if the
+2137.24,5.44,rest of your system is not ready for
+2139.16,5.0,that then the uh Power delivery will
+2142.68,4.48,fall
+2144.16,4.72,apart and then it it you will feel as if
+2147.16,4.6,the base is
+2148.88,6.76,disappearing uh so now let's go back to
+2151.76,8.16,these resistors here so here uh there
+2155.64,10.08,are the uh in the the input resistors
+2159.92,10.56,for the uh 6sn 7 drivers are originally
+2165.72,7.72,470k I would say decrease it tiny bit to
+2170.48,6.08,330k and that also has the same effect
+2173.44,4.76,as if you are decreasing the size of
+2176.56,7.039,your coupling
+2178.2,7.879,capacitor uh so if you have let's say 2
+2183.599,5.801,microfarad
+2186.079,8.321,470k that is equivalent to
+2189.4,7.679,having 3 microfarad capacitor with 330k
+2194.4,5.919,something like that so so just keep in
+2197.079,6.841,mind that that by change by lowering
+2200.319,7.121,that resistor you need to up the
+2203.92,6.159,capacitance for the coupling cap but for
+2207.44,5.24,the coupling cap the quality of the
+2210.079,5.441,coupling cap is a lot more important
+2212.68,6.639,than the actual value so if you can get
+2215.52,7.76,like even like a 0.1 microfarad very
+2219.319,6.841,high quality uh film capacitor go for
+2223.28,5.4,that rather than going for a half
+2226.16,6.0,microfarad or even a one microfarad but
+2228.68,6.399,lower grade capacitor it will give you a
+2232.16,5.08,much more satisfactory sound and here
+2235.079,5.24,this resistor doesn't have to be high
+2237.24,5.56,wattage even a half a wat is plenty
+2240.319,5.961,because there's not going to be any
+2242.8,6.519,current drawing through this and I would
+2246.28,6.76,recommend dropping this a little
+2249.319,7.361,bit because um especially here in this
+2253.04,6.6,driver Duty when you are pushing the 6
+2256.68,6.439,sn7 as you as you go higher and higher
+2259.64,7.92,in in in the output in the dynamic range
+2263.119,7.96,uh you are getting closer and closer to
+2267.56,6.759,uh uh so that it needs more and more
+2271.079,7.28,grid current to be drawn through that
+2274.319,9.161,resistor and that 330 is a lot more
+2278.359,8.321,gentle on the tube than 470k 470k is
+2283.48,7.76,like the absolute limit and you don't
+2286.68,8.52,want to run a tube in this heavy duty
+2291.24,8.0,close to its absolute limit at its uh
+2295.2,8.84,grid um grid resistor grid Bias
+2299.24,8.599,Resistor so go for 330k or maybe you can
+2304.04,7.12,even drop to 270 or 200k
+2307.839,5.441,and um and here now cathode resistor now
+2311.16,5.12,it has a common cathode you can even
+2313.28,5.68,like speed it to separate but if you
+2316.28,7.12,keep it as a common cathode instead of
+2318.96,9.28,the 390 I would go for like a
+2323.4,10.36,510 uh if it's uh if it's a
+2328.24,10.72,475 Vol B+ or or keep it maybe
+2333.76,6.12,570 51 570 I would say uh experiment
+2338.96,5.48,with
+2339.88,9.52,it um I I I gave it like five wat rated
+2344.44,7.679,resistor 570 ohm and try it out as a
+2349.4,5.84,starter with this and see if you can
+2352.119,5.161,decrease it measure the voltages measure
+2355.24,5.0,what is the current that these tubes are
+2357.28,6.12,biased at and uh if you are not
+2360.24,7.16,exceeding 50% plate
+2363.4,6.959,dissipation then you can go even lower
+2367.4,5.919,for this resistor value to give more
+2370.359,6.881,apparent power to your amplifier if you
+2373.319,7.841,need it but I would say just keep it at
+2377.24,6.4,570 and in this will ensure that the
+2381.16,3.76,this tube here will have an extremely
+2383.64,5.76,long
+2384.92,8.04,life and uh and for its load resistor
+2389.4,7.04,instead of the 47k to what I would
+2392.96,7.6,recommend little bit higher 56k and just
+2396.44,7.6,up the wattage for watts and uh and when
+2400.56,6.4,you have higher wattage resistor the
+2404.04,6.4,effect will be a more relaxed more Lush
+2406.96,7.04,sound and when you are listening to more
+2410.44,5.879,Dynamic music it means that more uh
+2414.0,4.92,voltage fluctuation higher current is
+2416.319,6.04,running through those resistors they are
+2418.92,5.88,heating up more and and the smaller the
+2422.359,5.801,resistor is in wattage the more it is
+2424.8,6.319,affected by thermal if
+2428.16,5.56,effects and uh if you put like a higher
+2431.119,5.401,voltage resistor there then it is going
+2433.72,5.96,to be thermally stable even when you
+2436.52,6.52,push the amplifier to its limits which
+2439.68,6.28,means that termal stability means that
+2443.04,7.039,um with temperature changes every
+2445.96,6.96,resistor changes resistance value and if
+2450.079,6.681,you have a higher voltage resistor it is
+2452.92,5.56,a lot more stable it changes value a lot
+2456.76,4.2,less
+2458.48,5.32,uh based on the material you are running
+2460.96,6.52,it and uh this is also true for this
+2463.8,6.2,half watt rated 330k resistor you can
+2467.48,5.32,put there like a two volt rated resistor
+2470.0,5.64,for extreme thermal stability and you
+2472.8,4.799,will be rewarded by it because this
+2475.64,4.32,resistor has a very high impact on the
+2477.599,6.161,sound however if you put there a 2 wat
+2479.96,5.399,resistor it will take ages to break in
+2483.76,4.8,and you just need to
+2485.359,6.921,be waiting for about a year for your
+2488.56,5.559,amplifier to to truly break in and and
+2492.28,3.88,and most people just don't have that
+2494.119,4.681,sort of patience so that's why I just
+2496.16,4.919,put like a half a watt resistor there
+2498.8,7.36,but if you are the patient can put on a
+2501.079,8.721,two wat resistor it will be good now
+2506.16,6.4,what else so this this 50k for what for
+2509.8,5.92,one of the the plates of the drivers and
+2512.56,9.24,this is for the other pair of the
+2515.72,8.44,pushpull uh driver same thing 56k 4 wat
+2521.8,5.519,and then output capacitor for the
+2524.16,6.72,drivers or originally it was quarter
+2527.319,7.76,microfarad 25 microfarad I I would
+2530.88,6.959,recommend like 25 to 1 microfarad
+2535.079,5.601,depending on your feedback loop what are
+2537.839,5.561,you doing if you're keeping the original
+2540.68,3.76,keep it25 if you are decreasing it you
+2543.4,4.679,can go
+2544.44,6.879,higher but go higher only if you have a
+2548.079,6.721,very high quality coupling capacitor and
+2551.319,8.161,and if price is your consideration then
+2554.8,7.6,rather change rather choose a 25
+2559.48,7.8,microfarad very high capacity coupling
+2562.4,8.959,cap than a one microfarad lower capacity
+2567.28,7.88,cap the even though it's it's 25
+2571.359,5.521,microfarad if it's a nice high uh
+2575.16,2.48,capacity coupling cap you will have
+2576.88,4.199,better
+2577.64,5.28,base than with the lower quality 1
+2581.079,5.641,microfarad
+2582.92,6.48,cap and I would say just keep that 1K uh
+2586.72,6.72,grid stop resistor and then the reason
+2589.4,7.52,for that is that the 807 also operates
+2593.44,6.44,into the high megahertz range and that 1
+2596.92,6.0,kilm resistor is needed there to make
+2599.88,6.92,sure that the tube will not start
+2602.92,6.84,working as a as a as a as a telegraph
+2606.8,6.2,tube tube in the megahertz range you
+2609.76,5.799,want to limit it to the audible range
+2613.0,6.2,just keep a 1K resistor there you can
+2615.559,4.961,also get by using like a 200 300 Ohm
+2619.2,5.28,resistor
+2620.52,7.92,but just uh today that we have more and
+2624.48,6.879,more RFI Emi pollution just use the 1K
+2628.44,5.72,resistor just use a very high quality
+2631.359,6.521,resistor I would recommend like a quash
+2634.16,5.679,PA carbon film resistor
+2637.88,5.92,it doesn't need to be high wattage one
+2639.839,6.921,watt is is plenty and it won't be
+2643.8,5.12,subject to any kind of thermal expansion
+2646.76,6.92,so one watt is
+2648.92,7.8,plenty um now keep keep the these
+2653.68,8.76,resistors 100K so these will be for the
+2656.72,8.16,807 the the bias grid bias resist uh in
+2662.44,5.119,not the yeah the grid bias
+2664.88,5.8,resistors however we are going going to
+2667.559,6.401,change this thing here so as you see in
+2670.68,6.96,the original uh amplifier what's the
+2673.96,7.159,time 44 minutes okay we have this schem
+2677.64,6.36,so they are common biased so there's a
+2681.119,5.44,common cathode resistor this thing here
+2684.0,4.88,shows uh this is where you can measure
+2686.559,5.081,it so these are the measuring terminals
+2688.88,6.04,so you can put probes there one end of
+2691.64,6.0,your meter to to this spot another end
+2694.92,5.6,of your meter to the other spot and then
+2697.64,4.439,you can adjust this pot and when you
+2700.52,6.36,read
+2702.079,7.681,zero uh between those two uh spots
+2706.88,6.4,that's when you get
+2709.76,6.68,uh uh like a perfect balance between the
+2713.28,7.4,two that's how you can balance them out
+2716.44,5.84,and uh your your question would be like
+2720.68,4.2,how how
+2722.28,5.36,come what's happening there because this
+2724.88,5.679,you see there's 100K and that's only 100
+2727.64,6.28,ohm what on Earth is going here so this
+2730.559,5.721,thing here this this voltage splitting
+2733.92,5.96,there and there's a PO there going to
+2736.28,6.68,ground uh so this this is where from the
+2739.88,5.28,the the Viper of that 100 oh pot this is
+2742.96,6.8,where the cathodes of the
+2745.16,7.56,07s go to ground so this is where where
+2749.76,6.599,the circuit terminates and what is
+2752.72,5.0,happening here is that uh this 100 oh
+2756.359,5.841,pot there
+2757.72,8.56,acts as a voltage divider for a part of
+2762.2,8.639,the cathode bias voltage and feeds it
+2766.28,7.48,into the uh grid bias so basically this
+2770.839,9.24,tube is like a
+2773.76,12.839,95% fixed bias uh sorry 95% Self Bias
+2780.079,8.601,with a 5 to 10% or 0 to 10% fixed bias
+2786.599,6.52,so it is a
+2788.68,6.52,hybrid uh Self Bias fixed bias
+2793.119,4.761,uh uh
+2795.2,4.72,mechanism which is
+2797.88,6.76,largely uh
+2799.92,8.12,self-biasing but it's using part of that
+2804.64,4.88,self-biasing voltage through this very
+2808.04,6.88,simple and
+2809.52,7.839,ingenious divider Network to also act
+2814.92,7.6,give a few volts
+2817.359,7.881,plus or minus to the uh as a fixed bias
+2822.52,7.319,for the tube and now in my experience
+2825.24,6.96,when I I redid my my my he kit I just
+2829.839,5.361,omitted this completely and you don't
+2832.2,6.28,need it at all so let's just go to the
+2835.2,7.44,next side so just take that at all that
+2838.48,7.28,I took it out completely and uh so what
+2842.64,5.719,I did is that it's there's it's just
+2845.76,5.96,connected to ground there's no put in
+2848.359,6.121,there these these the 100K input
+2851.72,5.0,resistor I mean grid resistor and this
+2854.48,5.52,grid resistor they go to the ground
+2856.72,7.399,directly and there is a cathode Bias
+2860.0,9.04,Resistor separate for each tube each 807
+2864.119,9.881,and instead of 100 ohm it's 1.2 kilm 5
+2869.04,7.96,wat rated for each 807 tube and what I
+2874.0,7.64,really recommend for you to try is
+2877.0,7.8,bypass it bypass each of them separately
+2881.64,8.8,with with a small electrolytic capacitor
+2884.8,9.2,22 to 47 microfarad 63 volt rated Ela
+2890.44,7.72,cmic 2 and now I know there's a lot of
+2894.0,7.119,people who don't like uh bypassing uh
+2898.16,5.919,the the cathodes because that that that
+2901.119,5.161,gives problems what I've noticed is that
+2904.079,5.401,when you bypass it with low quality
+2906.28,6.319,capacity that gives problems and under
+2909.48,7.44,lowquality capacitors I also add
+2912.599,7.72,specialty capacitors like uh the nichon
+2916.92,6.76,Muse which is absolute junk two thumbs
+2920.319,6.0,down or any kind of nichon just forget
+2923.68,5.08,it it should be banned nichon should be
+2926.319,5.601,banned from any and every single audio
+2928.76,5.68,product they are absolutely noisy really
+2931.92,6.679,they it is just horror but they do to
+2934.44,7.679,the sound change your nichon to an Ela
+2938.599,7.72,cic 2 and and you will have a jaw drop
+2942.119,8.561,it's it's just absolutely uh night and
+2946.319,7.881,day um and and uh so basically you can
+2950.68,6.48,put a cap there but I would say try it
+2954.2,6.0,without bypass cap and try it with the
+2957.16,7.12,Elna let it break in for a little while
+2960.2,6.84,and just go with the solution that you
+2964.28,4.92,like more if you are not using the
+2967.04,4.88,original Chassy you are doing a complete
+2969.2,5.599,rebuild you can put here A A camat
+2971.92,4.96,dealing film capacitor and that's even
+2974.799,5.8,better than the
+2976.88,7.4,Elna what else do we have here uh for a
+2980.599,7.601,finishing touches uh for the uh filament
+2984.28,7.559,Supply I do recommend uh that you even
+2988.2,6.84,if you have like a um a transformer for
+2991.839,6.321,the B+ Supply which you are rectifying
+2995.04,6.48,for the high voltage uh and it has a
+2998.16,5.199,filament binding in it just get a
+3001.52,5.559,separate filament
+3003.359,7.121,Transformer which is like a 5 to six amp
+3007.079,6.801,rated 6.3 volt filament Transformer and
+3010.48,7.599,use that separate filament Transformer
+3013.88,7.08,to drive to to heat the filaments and
+3018.079,6.641,and and that will be uh you will be
+3020.96,5.879,massively rewarded for that one thing
+3024.72,5.44,one extra thing that you will gain with
+3026.839,6.201,that is that put different switches for
+3030.16,6.48,your B+ and for your filament and then
+3033.04,6.64,you can turn on first your filaments all
+3036.64,6.08,your tubes warm up and when your tubes
+3039.68,5.96,are warmed then turn on the main
+3042.72,7.04,Transformer which turns on the
+3045.64,7.6,B+ and uh then you have your all tubes
+3049.76,6.359,cozy and warmed up and then they are
+3053.24,6.24,receiving the high voltage it is very
+3056.119,7.521,easy on the tubes and and and you will
+3059.48,8.68,have massive benefits for tube life and
+3063.64,6.76,Longevity for doing that uh versus the
+3068.16,5.399,case that the high voltage is starting
+3070.4,5.04,to hit the tubes before the the
+3073.559,4.641,filaments have warmed up and started
+3075.44,6.8,stabilizing and the other benefit is
+3078.2,9.28,that uh your main Transformer supplying
+3082.24,9.0,the B+ voltage has a a couple extra
+3087.48,5.879,watts of reserve of magnetic Reserve
+3091.24,6.319,that it doesn't need to supply the
+3093.359,8.76,filament you have that much energy more
+3097.559,8.721,left for your B+ voltage so that's my uh
+3102.119,9.081,suggestion for a heath kit rebuild for
+3106.28,8.48,um for um using the a0 tubes 07 tubes as
+3111.2,8.359,power tubes AS application and going in
+3114.76,8.319,the approximately 5 100 volt to 550 Volt
+3119.559,9.52,range I I have I have not changed it
+3123.079,12.04,here but this should be 475 to 550 DC
+3129.079,8.72,U so uh thank you team and uh and uh Ian
+3135.119,6.801,happy amplifier building have a
+3137.799,4.121,wonderful day bye-bye

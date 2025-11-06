@@ -1,0 +1,84 @@
+[
+  {
+    "id": "Ugwee7yAqx1xhVoJzjl4AaABAg",
+    "author": "@NickP333",
+    "text": "Hi there, Janos. Is that thumbnail a pic of your good ST-70? I’m really not a fan of the power cables that come with them. If for nothing but peace of mind, I always tend to add both chassis and earth ground to my projects. I noticed that it looks like you’ve twisted a few wires (the white ones) together and wrapped that greenish blue wire which I assume is likely the ground / negative, where the other white cables are the positive and neutral? \n\nDo I have that right? If so, may I ask what gauge wire and the rated max voltage is of them? \n\nIf the chassis wasn’t made of steel, I’d probably just drill out and add an IEC input to try different power cables. \nI’ve built a few power cables using high purity copper and braided them together, then soldering the wires to usually Wattgate male and female plugs.\n\nThank you in advance! 🔊🎃🎶🥳💨🐱🐱💜",
+    "published": "2025-09-30T16:07:13Z",
+    "replies": []
+  },
+  {
+    "id": "UgyBxIiBkp97SRkBXHB4AaABAg",
+    "author": "@asadabbasmirza9519",
+    "text": "Fc 8 Cube audio r not manufactured any more. \nPl check specs of newer versions ...",
+    "published": "2025-07-18T16:48:30Z",
+    "replies": []
+  },
+  {
+    "id": "UgzFMXoUVHIYzwvJXRh4AaABAg",
+    "author": "@jcloomis7788",
+    "text": "Hello Janos, I've been enjoying your channel for some time now.  For me it started with your Purposeful Audio System videos, which I would recommend to everyone.  Thanks for all the hard work and dedication that you are offering us.\nDo you have any plans on sharing your thoughts on DIY or kit tube power amplifiers in the 17-25 watt range or so in the future ?  \nAt some point, should living space allow it, I would enjoy trying my hand at restoring a vintage horn loaded speaker.  (I have compact speakers, Living Voice IBX r3 that I feel are a fine compromise given my living space and I feel are in line with Audio Note's as well as John Devore's philosophies on listening to reproduced music in the home, at least as I see it).  I do miss the days of DIY kits as offered by Sonic Frontiers/Assemblage,  or Audio Note UK for example.",
+    "published": "2025-06-26T09:52:43Z",
+    "replies": []
+  },
+  {
+    "id": "UgydX7iJdPIdJMbI1L14AaABAg",
+    "author": "@Gochtoni",
+    "text": "Hi Janos, I have been building my own equipment for 25 years and have built and listened to countless phono preamps. LR EQ, LCR EQ, RC EQ tubes, solid state, I know them all, also the Hagerman, Kondo, Audio Note, Wavac etc. 4 years ago I build my “ultimate” tube RIAA using LCR and D3a tubes. 2 years ago I build a DC coupled solid state phono with LR EQ using AD797 opamps. This is the best RIAA I used so far, way better than any phono stage I heared so far.",
+    "published": "2025-06-20T10:02:48Z",
+    "replies": []
+  },
+  {
+    "id": "Ugy8GvTElnIQSCmydM94AaABAg",
+    "author": "@asadabbasmirza9519",
+    "text": "Just one speaker terminal?",
+    "published": "2025-06-19T18:11:15Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "You can do that, if you already have the chosen tap for optimal speaker load. Or are you asking about the mark III? It's a monoblock, so only 1 speaker per monoblock;",
+        "published": "2025-06-19T20:13:41Z",
+        "parentId": "Ugy8GvTElnIQSCmydM94AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgzwKpHx53LuM8F0pth4AaABAg",
+    "author": "@jimmiedean8035",
+    "text": "Go though , all the fine tuning. \nThen plug into wall power. \nLike putting low grade fuel , in a high compression engine. What kind of P.A. system ? KV2 audio , is ultra high Fidelity. Not the same as other PA systems. 🤔😎",
+    "published": "2025-06-19T12:54:48Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "KV2 audio?",
+        "published": "2025-06-19T20:12:14Z",
+        "parentId": "UgzwKpHx53LuM8F0pth4AaABAg"
+      },
+      {
+        "author": "@jimmiedean8035",
+        "text": "​@realworldaudio Yes. They do orchestra sound systems. Broadway sound etc.\nThree stage , 3 octave amplifiers. Very high Fidelity specs. Beyond anything else. \nGeorge the designer is a genius. 😊",
+        "published": "2025-06-19T20:40:59Z",
+        "parentId": "UgzwKpHx53LuM8F0pth4AaABAg"
+      },
+      {
+        "author": "@realworldaudio",
+        "text": "@jimmiedean8035 Thank you Jimmie ; )",
+        "published": "2025-06-19T21:24:23Z",
+        "parentId": "UgzwKpHx53LuM8F0pth4AaABAg"
+      }
+    ]
+  },
+  {
+    "id": "UgxpgVh1nzc8UVi6p_B4AaABAg",
+    "author": "@greenlanternseven",
+    "text": "Hello Janos from Meaford Ontario Canada, fantastic information sir and ironically I am just now going to upgrade my Rotel RA -820BX3 and use Audio Note tantalum resistors and Audio Note Kaisis electrolytic s ...Audio Note is so expensive lol I think the resistors I want sell here for $89 each yikes, thx for the awesome videos Janos I enjoy learning from you, have a great day",
+    "published": "2025-06-19T11:40:30Z",
+    "replies": [
+      {
+        "author": "@realworldaudio",
+        "text": "Enjoy the upgrades! It is so rewarding. :)",
+        "published": "2025-06-19T20:12:01Z",
+        "parentId": "UgxpgVh1nzc8UVi6p_B4AaABAg"
+      }
+    ]
+  }
+]
